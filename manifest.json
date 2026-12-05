@@ -1,8 +1,8 @@
 {
-  "version_name": "1.0.1",
+  "version_name": "1.0.2",
   "min_apk_version": 1,
-  "updated_at": "2026-12-05T21:27:28.223Z",
-  "changelog": "Update Training Camp & Shooting Range (collision asli + minimap Zepetto), 18 Char 3PV, Bot C4 & Quick-Switch Fix, Tactical Launcher",
+  "updated_at": "2026-12-05T22:25:43.443Z",
+  "changelog": "Fix force close saat login, update Credits & Patch Notes, update map Training Camp & Shooting Range",
   "files": [
     {
       "path": "dlls/libcspb_server_android_arm64.so",
@@ -18,8 +18,8 @@
     },
     {
       "path": "cl_dlls/libmenu.so",
-      "size": 23321832,
-      "sha256": "3d7b419a94f46f69187d5342c0fbd720a984b664b301c291ea379240df471d0e",
+      "size": 23293320,
+      "sha256": "1796069fe8522924e698302bd6f7a80841d96decb500627a4071c700e1fbb16c",
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libmenu.so"
     },
     {
