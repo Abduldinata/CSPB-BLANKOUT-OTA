@@ -1,0 +1,85 @@
+{
+  "version_name": "1.0.1",
+  "min_apk_version": 1,
+  "updated_at": "2026-12-05T21:27:28.223Z",
+  "changelog": "Update Training Camp & Shooting Range (collision asli + minimap Zepetto), 18 Char 3PV, Bot C4 & Quick-Switch Fix, Tactical Launcher",
+  "files": [
+    {
+      "path": "dlls/libcspb_server_android_arm64.so",
+      "size": 4722136,
+      "sha256": "ebe122f344cf417b32181b5d5a9be9fd0fda8611d62385a11defe386c1f73b82",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/dlls/libcspb_server_android_arm64.so"
+    },
+    {
+      "path": "cl_dlls/libcspb_client_android_arm64.so",
+      "size": 3494816,
+      "sha256": "9a483de70d6e9115c75d03baad2581884ce95c5d7da85734532ed2fc8daf0247",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libcspb_client_android_arm64.so"
+    },
+    {
+      "path": "cl_dlls/libmenu.so",
+      "size": 23321832,
+      "sha256": "3d7b419a94f46f69187d5342c0fbd720a984b664b301c291ea379240df471d0e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libmenu.so"
+    },
+    {
+      "path": "maps/pb_trainingcamp.bsp",
+      "size": 583328,
+      "sha256": "ea2d0977e413501dad99f78d3a8e92edb25d4af00df83740f336dafde5724654",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_trainingcamp.bsp"
+    },
+    {
+      "path": "maps/pb_shootingrange.bsp",
+      "size": 179512,
+      "sha256": "75dfe824deb90843d082148901c84472f26a1698fdec16c9ec4d3587c41bb83f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_shootingrange.bsp"
+    },
+    {
+      "path": "overviews/pb_trainingcamp.png",
+      "size": 73426,
+      "sha256": "30d8fecdcbf4185a90a7ffa733049b0dcf159fad9a2bf1e672b14d54658baa98",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_trainingcamp.png"
+    },
+    {
+      "path": "overviews/pb_trainingcamp.txt",
+      "size": 234,
+      "sha256": "45e110354183f1975e2588480fbfec3d4febfa07946730d976fb77b8ac8009a0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_trainingcamp.txt"
+    },
+    {
+      "path": "overviews/pb_shootingrange.png",
+      "size": 58903,
+      "sha256": "3264fd897bf357e984ee644371a79628b40c14ac581785f9f3aa8c94821c3046",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_shootingrange.png"
+    },
+    {
+      "path": "overviews/pb_shootingrange.txt",
+      "size": 186,
+      "sha256": "45abc7b6344cc9d2a876991292076df55cb54a312c026c7bb9583b046474e5e1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_shootingrange.txt"
+    },
+    {
+      "path": "practice.cfg",
+      "size": 742,
+      "sha256": "521056aa9fd9963d91acfa99113e743354d76fd9c68e892d3cd3aa7cf8a5e8c8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/practice.cfg"
+    },
+    {
+      "path": "shop_catalog.ini",
+      "size": 112785,
+      "sha256": "866d6ae21e08a05eefec48d035c1bac0f3f3db28a5d245cf35de34ba1a433b40",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/shop_catalog.ini"
+    }
+  ],
+  "packages": [
+    {
+      "id": "chars_3pv_v101",
+      "url": "https://github.com/Abduldinata/CSPB-BLANKOUT-OTA/releases/download/v1.0.1/chars_3pv_v101.zip",
+      "sha256": "b676b275e4dcdfd01f84d7e2b63e292367ad5254572963c85d75780fb2ffc7af",
+      "size": 87793278,
+      "target_dir": "",
+      "target_root": "cspb"
+    }
+  ],
+  "delete_files": []
+}

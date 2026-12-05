@@ -1,0 +1,13 @@
+// overview description file for pb_trainingcamp.bsp (Official Zepetto TabMinimap calibrated to GoldSrc)
+global
+{
+	ZOOM		1.73
+	ORIGIN		27.00	350.00	45.00
+	ROTATED		1
+}
+
+layer
+{
+	IMAGE	"overviews/pb_trainingcamp.png"
+	HEIGHT	-304.00
+}
