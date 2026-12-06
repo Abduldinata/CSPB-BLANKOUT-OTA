@@ -1,417 +1,512 @@
 {
-    "version_name":  "1.0.3",
-    "min_apk_version":  1,
-    "updated_at":  "2026-12-06T13:26:41.736Z",
-    "changelog":  "Showroom PBIC 2023 lightmap \u0026 neon glow, 12 3D Weapon Accessories (Charm), 5 Animated Namecards (Waiting Room/Scoreboard/Spectator), 3D Weapon Detail Viewer, PB Spectator Card, C4 defuse crouch \u0026 audio, Radar Site A/B fix, 8-slot Buymenu",
-    "files":  [
-                  {
-                      "path":  "cl_dlls/libcspb_client_android_arm64.so",
-                      "size":  3523976,
-                      "sha256":  "8efa89085f1332b8947ff07bb1d7220992941f0db0d11c97e0d795177582bcf9",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libcspb_client_android_arm64.so"
-                  },
-                  {
-                      "path":  "cl_dlls/libmenu.so",
-                      "size":  23907920,
-                      "sha256":  "908688a58181d8ddf7a2618f5089657715c39a04264900a46c8413d54ea70841",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libmenu.so"
-                  },
-                  {
-                      "path":  "dlls/libcspb_server_android_arm64.so",
-                      "size":  4724776,
-                      "sha256":  "8ba0a1e93ab3205372f52a3005c31a91aa0cd8f97180196b5ff617d6bb87f966",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/dlls/libcspb_server_android_arm64.so"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_blackcat.png",
-                      "size":  5282,
-                      "sha256":  "179751b097df2be670aeabb559e5070b2965f602aa1f0ff111a647b2f5bdbc4c",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_blackcat.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_butterfly_blue.png",
-                      "size":  6688,
-                      "sha256":  "25fe7d3108a872d8c6d177cc3aeb37c9c2293a83417097d4f0af4ff423952941",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_butterfly_blue.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_cendrawasih.png",
-                      "size":  3023,
-                      "sha256":  "1a8e45db2958be88c00adaf6ea6d1baba60f5f23d3d1fc98781ab1c770ea3e62",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_cendrawasih.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_emerald.png",
-                      "size":  7015,
-                      "sha256":  "7ca120e7da4c3eb9aed17569904145149dd6ba1a307b083f3a6b2b83d0426173",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_emerald.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_garuda.png",
-                      "size":  7340,
-                      "sha256":  "2ce6549642fe9c744b29fbee804c1dae01d873208202d53749a7c6304806878b",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_garuda.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_jakarta2020.png",
-                      "size":  2481,
-                      "sha256":  "9fe0dc1c0c8f0e4d93194af808bdbe0b94d44c508a9ab3dfc2c790f6ad4775fb",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_jakarta2020.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_katana_akai.png",
-                      "size":  5209,
-                      "sha256":  "9662db2882f0e38b43c2d3a68145c5c6a938a80b9f7dab6fcdad7ad17844462d",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_katana_akai.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_medal_gold.png",
-                      "size":  7229,
-                      "sha256":  "8231d97e0611c6a2f24fd91b2c4d11e363d9919a78eccbbfb421356884070e18",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_medal_gold.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_pegasus.png",
-                      "size":  4310,
-                      "sha256":  "c9e72025fd65e977b7020c6ef58e6c38b02dd3438fc2eb861c913e13564da906",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_pegasus.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_pejuang.png",
-                      "size":  5934,
-                      "sha256":  "71ce15046cfe7b0a9a6bb9e6dfcdc06e6ceea15f0b6262b0f87e0574549d365f",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_pejuang.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_spider.png",
-                      "size":  4592,
-                      "sha256":  "0a27e6fc1931ea1076542380a95bbb2703b99bbb904d174f3e17a97349c68ffe",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_spider.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/accessories/acc_tiger.png",
-                      "size":  3523,
-                      "sha256":  "df2387c331a9ef68aa5dbf62624e64f74ebf9e00ea77a69d8e7483c1d2e040ee",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_tiger.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_01.png",
-                      "size":  79113,
-                      "sha256":  "db926057bc104925df99d1c25e743037768f83e56ffa7bef00393968ed16fce7",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_01.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_01_icon.png",
-                      "size":  15020,
-                      "sha256":  "7723d2c65879cdd44f5307f98854114cf29f7e61c822044a343e68d4b303679e",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_01_icon.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_02.png",
-                      "size":  126074,
-                      "sha256":  "8be775a2133d2b3dc5ab68e2acee66ed2881dc2a0fc08d20a3469502bc93f5af",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_02.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_02_icon.png",
-                      "size":  14448,
-                      "sha256":  "067a47810a5834b7e3fbacbabbc737c3cbfb57a3587ba7c847cd6b838137927b",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_02_icon.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_03.png",
-                      "size":  102195,
-                      "sha256":  "719318873e8cb01a1392af4a03a251221d8ce18ce9a427d4d082f660dcc49afd",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_03.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_03_icon.png",
-                      "size":  15450,
-                      "sha256":  "2287950840e0f6a6e17dcfc0ed6bc9ba855a64346a15b44f2bc3d2df1d57ddc8",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_03_icon.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_04.png",
-                      "size":  52879,
-                      "sha256":  "e449ecb41fff469acba101295854177816e50719f4f3525ef9727f97742ffdea",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_04.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_04_icon.png",
-                      "size":  9059,
-                      "sha256":  "7c1e76685ebe4781346c4ebd25792c7f9747f47750bd9d7d107e65810d8d3df2",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_04_icon.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_05.png",
-                      "size":  56284,
-                      "sha256":  "7a8a165e0fdf93602ec788ea139aa60c309bc00f1b71489d9b47e54425372c16",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_05.png"
-                  },
-                  {
-                      "path":  "gfx/billflx/gifname/nc_05_icon.png",
-                      "size":  11540,
-                      "sha256":  "d4c2625fa37427a7226799a437a60eab3159003dc31d505fc500769f65dabf14",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_05_icon.png"
-                  },
-                  {
-                      "path":  "maps/pb_shootingrange.bsp",
-                      "size":  179512,
-                      "sha256":  "5030e65d1713419af1b496c09e463929e02cce24fbbd965c3d3e8d76bd4917a6",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_shootingrange.bsp"
-                  },
-                  {
-                      "path":  "maps/pb_trainingcamp.bsp",
-                      "size":  583328,
-                      "sha256":  "37c90b5dc767e8e39a8dbb990d09f53f937dd54e96f8a860c3336d07e4fca159",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_trainingcamp.bsp"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_blackcat.mdl",
-                      "size":  69984,
-                      "sha256":  "c85cfb59fda6eb9c65c6b3dd342b4358e4e28595281edc1de16add0497fb3528",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_blackcat.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_butterfly_blue.mdl",
-                      "size":  94748,
-                      "sha256":  "ba91cddb9a261348722599ed21b649bb58c3a58a763c0001c233b474e858a6cd",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_butterfly_blue.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_cendrawasih.mdl",
-                      "size":  85052,
-                      "sha256":  "f5482f7584d5ddcfd92f79818f3c81e3f44a75b2c0214ef9c616bdecff62acae",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_cendrawasih.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_emerald.mdl",
-                      "size":  70384,
-                      "sha256":  "06f1ec6ef5dceca0909fd2d8830a793a304f462811eaae693cd40e78575ddbca",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_emerald.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_garuda.mdl",
-                      "size":  42120,
-                      "sha256":  "f673f480c5b50878ed2de88eeb66f7c8d11f6c3cc53f20441e9be156d92fa5ca",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_garuda.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_jakarta2020.mdl",
-                      "size":  38136,
-                      "sha256":  "930d116208b9759853bea85c7c1a82a1ce9e681f5dc7f79c57386c62421ba074",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_jakarta2020.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_katana_akai.mdl",
-                      "size":  67504,
-                      "sha256":  "d5ea70f4b339dacca5cf3a55905fd6983c72003588c83ee7b8cc8d6bd766e63c",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_katana_akai.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_medal_gold.mdl",
-                      "size":  55744,
-                      "sha256":  "8ba2043969b8662d448028da426d46de8e2d4b29958a6a8621554125a47e251a",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_medal_gold.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_pegasus.mdl",
-                      "size":  53696,
-                      "sha256":  "6d060bafd175a4f19816513625366716ec10296e0d77ba9a0b80dd394bc12484",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_pegasus.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_pejuang.mdl",
-                      "size":  22152,
-                      "sha256":  "fe427d78845011b2789b5b9986df3d4a92f114146b8687cf45cf616e27c321b0",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_pejuang.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_spider.mdl",
-                      "size":  41144,
-                      "sha256":  "3266a2645a15a8f56bf1d24b981e710b62286cf8003fb69a568e0a79e613eb73",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_spider.mdl"
-                  },
-                  {
-                      "path":  "models/pb/accessories/acc_tiger.mdl",
-                      "size":  54644,
-                      "sha256":  "a6ca154e3e46613cd3ec6557b6e9497fad0a096773162eb362c0e966a6f79c8e",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_tiger.mdl"
-                  },
-                  {
-                      "path":  "models/pb/weapons/mars_saber/v_mars_saber.mdl",
-                      "size":  124284,
-                      "sha256":  "09d840890e2db5d23e0b3bb3a4fcda55826ca3d835f5fadaffb2063a01cc05ed",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/mars_saber/v_mars_saber.mdl"
-                  },
-                  {
-                      "path":  "models/pb/weapons/saber/v_saber.mdl",
-                      "size":  155096,
-                      "sha256":  "048dd0b56ccd184101d2453778429f7f10efe3553826e0a51318d77475c35aaa",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/saber/v_saber.mdl"
-                  },
-                  {
-                      "path":  "models/ui/pbic_bottom_lit.png",
-                      "size":  78643,
-                      "sha256":  "8fd444f8e5b17370e8e47621955cc77a6a1471b27d56e621f354a38072a6397c",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_bottom_lit.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_decal_264.png",
-                      "size":  75768,
-                      "sha256":  "c2799abcb9ceb66dc0f97bc0a23cce2b6054f0c5c56c292df1aa5cc5bc218570",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_decal_264.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_decal_279.png",
-                      "size":  156269,
-                      "sha256":  "f7bb0888369132cf18d701d256fefc9da493f673bffc6731164a467bf0006acd",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_decal_279.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_glass_floor.png",
-                      "size":  281384,
-                      "sha256":  "86c7c2180ebc9525180dde865d550f3e337c45a1a9a3fa117dacd5f0ca27a4d9",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glass_floor.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_glow_237.png",
-                      "size":  3164,
-                      "sha256":  "1ff483019bd9e995d0a83048beab4b74d5bd0296e5f11c428ca4b01a82f186da",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_237.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_glow_251.png",
-                      "size":  2520,
-                      "sha256":  "e02db43093a40532a3b79f1a7be477bdc37a4d43df4daa4ecae0e64f0e238da7",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_251.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_glow_308.png",
-                      "size":  5089,
-                      "sha256":  "f92d75f3be3ccad40d1dca0fd6eb3e68876b0e10909e6d00fba86746ea264104",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_308.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_glow_322.png",
-                      "size":  5954,
-                      "sha256":  "935d8680e708d0a06ff62602a2e77c45f31a7dfcdfecaa6acdbba58053552177",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_322.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_glow_335.png",
-                      "size":  9681,
-                      "sha256":  "6fea810e1004429386b60c48d222a7d10a2825f673986802421cae54cfda9d66",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_335.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_glow_375.png",
-                      "size":  3490,
-                      "sha256":  "a1f66bcf701a513ccbd99df158a295cb2211aa5a58179a31ecfd279ba2945fd0",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_375.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_glow_388.png",
-                      "size":  270582,
-                      "sha256":  "d3b80827e51a668e3ee2edf12691e7e9039e585f0d7f0e942566aa868f3516de",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_388.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_screen_163.png",
-                      "size":  860995,
-                      "sha256":  "de2e0e1b491f1764b6e544aac25659528d1f2f37b5f4757ffd0971c800c317d8",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_screen_163.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_screen_189.png",
-                      "size":  305234,
-                      "sha256":  "492850d9f4cd9ff050f6ea284d6718828b7bed52042a0cd68ece6d883740ef5c",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_screen_189.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_screen_199.png",
-                      "size":  1953766,
-                      "sha256":  "997ffa4d1246191e0bb450702854ac35bef4b1803ef1371f89f30dd113ca17cb",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_screen_199.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_world_lit.png",
-                      "size":  3824742,
-                      "sha256":  "689585916a2dfbb8f4b54240df4412087c1c9667dcb2577b84e499b77f2b17ab",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_world_lit.png"
-                  },
-                  {
-                      "path":  "models/ui/pbic_world_refl.png",
-                      "size":  3025312,
-                      "sha256":  "dd202b4c07df9243e141c9b50194bf095b74b6838a8f9f963137a14f0b0c8db9",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_world_refl.png"
-                  },
-                  {
-                      "path":  "models/ui/showroom.mdl",
-                      "size":  2597244,
-                      "sha256":  "53bd53635844d0a893f65cb6ae424386f6203fca2a253ae05b0d55c7302504bf",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/showroom.mdl"
-                  },
-                  {
-                      "path":  "overviews/pb_shootingrange.png",
-                      "size":  58903,
-                      "sha256":  "3264fd897bf357e984ee644371a79628b40c14ac581785f9f3aa8c94821c3046",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_shootingrange.png"
-                  },
-                  {
-                      "path":  "overviews/pb_shootingrange.txt",
-                      "size":  186,
-                      "sha256":  "45abc7b6344cc9d2a876991292076df55cb54a312c026c7bb9583b046474e5e1",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_shootingrange.txt"
-                  },
-                  {
-                      "path":  "overviews/pb_trainingcamp.png",
-                      "size":  73426,
-                      "sha256":  "30d8fecdcbf4185a90a7ffa733049b0dcf159fad9a2bf1e672b14d54658baa98",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_trainingcamp.png"
-                  },
-                  {
-                      "path":  "overviews/pb_trainingcamp.txt",
-                      "size":  234,
-                      "sha256":  "45e110354183f1975e2588480fbfec3d4febfa07946730d976fb77b8ac8009a0",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_trainingcamp.txt"
-                  },
-                  {
-                      "path":  "practice.cfg",
-                      "size":  771,
-                      "sha256":  "0bb69627a32809d5178e94f029799531e9b9d57a223f49e8248009beb82045a9",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/practice.cfg"
-                  },
-                  {
-                      "path":  "shop_catalog.ini",
-                      "size":  113677,
-                      "sha256":  "2fb4522a625b22ebbba22f4fcfc745a3b5eb42ca996b03487cdacb61fc319af0",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/shop_catalog.ini"
-                  },
-                  {
-                      "path":  "sound/effect/MV_Ann_Bomb_Exploded.wav",
-                      "size":  120010,
-                      "sha256":  "c4faa21856227ef8e070ea6b80aa756d481c6eb0ffb9aebbdaa014eea3fb3391",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/sound/effect/MV_Ann_Bomb_Exploded.wav"
-                  },
-                  {
-                      "path":  "touch/buymenu.cfg",
-                      "size":  14209,
-                      "sha256":  "1fb2469657f69380f65d712b667f0d197e356fe21482e2402e3a1bf8a38ca18b",
-                      "url":  "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/touch/buymenu.cfg"
-                  }
-              ],
-    "packages":  [
-                     {
-                         "id":  "chars_3pv_v101",
-                         "url":  "https://github.com/Abduldinata/CSPB-BLANKOUT-OTA/releases/download/v1.0.1/chars_3pv_v101.zip",
-                         "sha256":  "b676b275e4dcdfd01f84d7e2b63e292367ad5254572963c85d75780fb2ffc7af",
-                         "size":  87793278,
-                         "target_dir":  "",
-                         "target_root":  "cspb"
-                     }
-                 ],
-    "delete_files":  [
-
-                     ]
+  "version_name": "1.0.4",
+  "min_apk_version": 1,
+  "updated_at": "2026-12-06T15:30:01.105Z",
+  "changelog": "Optimasi data -889 MB (hapus legacy models/billflx & duplikat) + levelshots PNG, fix w_model senjata jatuh rata di lantai, fix fisika helm jatuh tidak meluncur, fix mayat mati di udara jatuh ke tanah (human & bot), sinkronisasi versi v1.0.4",
+  "files": [
+    {
+      "path": "cl_dlls\\libcspb_client_android_arm64.so",
+      "size": 3523984,
+      "sha256": "0bf05c9082e8bb07460a5e2dbfe455a72a1f995bf7e5a7fe5b5e221328b0cbb8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls\\libcspb_client_android_arm64.so"
+    },
+    {
+      "path": "cl_dlls\\libmenu.so",
+      "size": 23908992,
+      "sha256": "d2b4b104781ceed46bcba6675e8c9100e5b4f15e27ce3dc6d16069e2ee731b99",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls\\libmenu.so"
+    },
+    {
+      "path": "dlls\\libcspb_server_android_arm64.so",
+      "size": 4727528,
+      "sha256": "c12a92cdbfdb85121956acb71d7feb4492d070e8cf9efcd9eb93396047b6fbad",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/dlls\\libcspb_server_android_arm64.so"
+    },
+    {
+      "path": "gameinfo.txt",
+      "size": 682,
+      "sha256": "4033ed7b9719bdacb618cc9f4d312521cbade3e63fb60d260a2bf50c21e9030d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gameinfo.txt"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_blackcat.png",
+      "size": 5282,
+      "sha256": "179751b097df2be670aeabb559e5070b2965f602aa1f0ff111a647b2f5bdbc4c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_blackcat.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_butterfly_blue.png",
+      "size": 6688,
+      "sha256": "25fe7d3108a872d8c6d177cc3aeb37c9c2293a83417097d4f0af4ff423952941",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_butterfly_blue.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_cendrawasih.png",
+      "size": 3023,
+      "sha256": "1a8e45db2958be88c00adaf6ea6d1baba60f5f23d3d1fc98781ab1c770ea3e62",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_cendrawasih.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_emerald.png",
+      "size": 7015,
+      "sha256": "7ca120e7da4c3eb9aed17569904145149dd6ba1a307b083f3a6b2b83d0426173",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_emerald.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_garuda.png",
+      "size": 7340,
+      "sha256": "2ce6549642fe9c744b29fbee804c1dae01d873208202d53749a7c6304806878b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_garuda.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_jakarta2020.png",
+      "size": 2481,
+      "sha256": "9fe0dc1c0c8f0e4d93194af808bdbe0b94d44c508a9ab3dfc2c790f6ad4775fb",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_jakarta2020.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_katana_akai.png",
+      "size": 5209,
+      "sha256": "9662db2882f0e38b43c2d3a68145c5c6a938a80b9f7dab6fcdad7ad17844462d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_katana_akai.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_medal_gold.png",
+      "size": 7229,
+      "sha256": "8231d97e0611c6a2f24fd91b2c4d11e363d9919a78eccbbfb421356884070e18",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_medal_gold.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_pegasus.png",
+      "size": 4310,
+      "sha256": "c9e72025fd65e977b7020c6ef58e6c38b02dd3438fc2eb861c913e13564da906",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_pegasus.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_pejuang.png",
+      "size": 5934,
+      "sha256": "71ce15046cfe7b0a9a6bb9e6dfcdc06e6ceea15f0b6262b0f87e0574549d365f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_pejuang.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_spider.png",
+      "size": 4592,
+      "sha256": "0a27e6fc1931ea1076542380a95bbb2703b99bbb904d174f3e17a97349c68ffe",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_spider.png"
+    },
+    {
+      "path": "gfx\\billflx\\accessories\\acc_tiger.png",
+      "size": 3523,
+      "sha256": "df2387c331a9ef68aa5dbf62624e64f74ebf9e00ea77a69d8e7483c1d2e040ee",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_tiger.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_01.png",
+      "size": 79113,
+      "sha256": "db926057bc104925df99d1c25e743037768f83e56ffa7bef00393968ed16fce7",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_01.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_01_icon.png",
+      "size": 15020,
+      "sha256": "7723d2c65879cdd44f5307f98854114cf29f7e61c822044a343e68d4b303679e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_01_icon.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_02.png",
+      "size": 126074,
+      "sha256": "8be775a2133d2b3dc5ab68e2acee66ed2881dc2a0fc08d20a3469502bc93f5af",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_02.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_02_icon.png",
+      "size": 14448,
+      "sha256": "067a47810a5834b7e3fbacbabbc737c3cbfb57a3587ba7c847cd6b838137927b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_02_icon.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_03.png",
+      "size": 102195,
+      "sha256": "719318873e8cb01a1392af4a03a251221d8ce18ce9a427d4d082f660dcc49afd",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_03.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_03_icon.png",
+      "size": 15450,
+      "sha256": "2287950840e0f6a6e17dcfc0ed6bc9ba855a64346a15b44f2bc3d2df1d57ddc8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_03_icon.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_04.png",
+      "size": 52879,
+      "sha256": "e449ecb41fff469acba101295854177816e50719f4f3525ef9727f97742ffdea",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_04.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_04_icon.png",
+      "size": 9059,
+      "sha256": "7c1e76685ebe4781346c4ebd25792c7f9747f47750bd9d7d107e65810d8d3df2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_04_icon.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_05.png",
+      "size": 56284,
+      "sha256": "7a8a165e0fdf93602ec788ea139aa60c309bc00f1b71489d9b47e54425372c16",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_05.png"
+    },
+    {
+      "path": "gfx\\billflx\\gifname\\nc_05_icon.png",
+      "size": 11540,
+      "sha256": "d4c2625fa37427a7226799a437a60eab3159003dc31d505fc500769f65dabf14",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_05_icon.png"
+    },
+    {
+      "path": "levelshots\\crackdown_2_16x9.png",
+      "size": 1401515,
+      "sha256": "e40a884bc59424c85f80c598ed53c0fb2a3c42a2b89b750a029c8b6bb9d8993f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\crackdown_2_16x9.png"
+    },
+    {
+      "path": "levelshots\\crackdown_deserted_16x9.png",
+      "size": 1230134,
+      "sha256": "cae433067319a18311658f4ac1296a432678aa4a90c10acf12289818b1c87d98",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\crackdown_deserted_16x9.png"
+    },
+    {
+      "path": "levelshots\\de_blowcity_cspb_16x9.png",
+      "size": 963866,
+      "sha256": "a52eac810c3a458145d35b254309440d3ba9f2cc43cabeb915a09ec03b19fa8f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\de_blowcity_cspb_16x9.png"
+    },
+    {
+      "path": "levelshots\\dm_dsquad_cspb_16x9.png",
+      "size": 1275247,
+      "sha256": "5f80c47b0d72c2768f77c5b14b801caf7b4ff0491d463bd8c09ba72ab399e465",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\dm_dsquad_cspb_16x9.png"
+    },
+    {
+      "path": "levelshots\\downtown_16x9.png",
+      "size": 1773636,
+      "sha256": "3269e30770b9659b3ed92cb4030592ce8c1dd997220151bf9fbb4ef7016cb061",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\downtown_16x9.png"
+    },
+    {
+      "path": "levelshots\\midnight_zone_16x9.png",
+      "size": 1061476,
+      "sha256": "2cc7499573517fa92e085fa8c037d98bd2b15f1930ee3b3a019da071b3df24cd",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\midnight_zone_16x9.png"
+    },
+    {
+      "path": "levelshots\\pb_ampera_bridge_16x9.png",
+      "size": 52310,
+      "sha256": "9e6acf596705b52f905b5083ca0583e609de90d4e75112f2eba9cfc8cbd257c5",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_ampera_bridge_16x9.png"
+    },
+    {
+      "path": "levelshots\\pb_burning_hall_16x9.png",
+      "size": 1270786,
+      "sha256": "5623ecd686d6e3ebd79a18b9d0c85ffbdb497d284247721920b6b563ac8684ef",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_burning_hall_16x9.png"
+    },
+    {
+      "path": "levelshots\\pb_library_16x9.png",
+      "size": 1256762,
+      "sha256": "1a3d7d83b792ebde35030a27cd9f7bb192e95fcb1719b958d81e901f06444758",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_library_16x9.png"
+    },
+    {
+      "path": "levelshots\\pb_luxville_16x9.png",
+      "size": 1161350,
+      "sha256": "0b0049d77b1e78f036d83178b671ae608b56deaf101e6634bec8ebfcb28d7345",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_luxville_16x9.png"
+    },
+    {
+      "path": "levelshots\\pb_midtown_16x9.png",
+      "size": 1474779,
+      "sha256": "1a6c893c1b43e29fb292b191ff00b188688fe95d9b6aa96262cc05fe85719666",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_midtown_16x9.png"
+    },
+    {
+      "path": "levelshots\\pb_mini_indonesia_16x9.png",
+      "size": 1221990,
+      "sha256": "fc132390ed6c6f262b03ed9b365b81786044103f0f2d6f0b3549af5ff16806e1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_mini_indonesia_16x9.png"
+    },
+    {
+      "path": "levelshots\\pb_mstation_16x9.png",
+      "size": 1265953,
+      "sha256": "b8f41d230acbc6c7605ce36cf8fbfa1e11e7dcb40bc9aea9003cc36fd522dac1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_mstation_16x9.png"
+    },
+    {
+      "path": "levelshots\\pb_portacaba_16x9.png",
+      "size": 1316168,
+      "sha256": "5c47d95d9719973be9d8ebf3b3b66403b3f2231d6bee09ed2a96505fc3abcc8d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_portacaba_16x9.png"
+    },
+    {
+      "path": "levelshots\\redrock_16x9.png",
+      "size": 1277967,
+      "sha256": "03517faf256778d7c28680038b89478c05cc446c5476088999b0ee4df15e2c4f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\redrock_16x9.png"
+    },
+    {
+      "path": "levelshots\\saint_mansion_16x9.png",
+      "size": 1258251,
+      "sha256": "a0319be513278034348628eb336f854aa3172969734cd0ef2dfe053f50a92612",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\saint_mansion_16x9.png"
+    },
+    {
+      "path": "liblist.gam",
+      "size": 395,
+      "sha256": "e4fbae26d1f1d9288eb34f0923c8147deee5dc786fa6ebdbde4098d58cad0124",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/liblist.gam"
+    },
+    {
+      "path": "maps\\pb_shootingrange.bsp",
+      "size": 179512,
+      "sha256": "5030e65d1713419af1b496c09e463929e02cce24fbbd965c3d3e8d76bd4917a6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps\\pb_shootingrange.bsp"
+    },
+    {
+      "path": "maps\\pb_trainingcamp.bsp",
+      "size": 583328,
+      "sha256": "37c90b5dc767e8e39a8dbb990d09f53f937dd54e96f8a860c3336d07e4fca159",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps\\pb_trainingcamp.bsp"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_blackcat.mdl",
+      "size": 69984,
+      "sha256": "c85cfb59fda6eb9c65c6b3dd342b4358e4e28595281edc1de16add0497fb3528",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_blackcat.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_butterfly_blue.mdl",
+      "size": 94748,
+      "sha256": "ba91cddb9a261348722599ed21b649bb58c3a58a763c0001c233b474e858a6cd",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_butterfly_blue.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_cendrawasih.mdl",
+      "size": 85052,
+      "sha256": "f5482f7584d5ddcfd92f79818f3c81e3f44a75b2c0214ef9c616bdecff62acae",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_cendrawasih.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_emerald.mdl",
+      "size": 70384,
+      "sha256": "06f1ec6ef5dceca0909fd2d8830a793a304f462811eaae693cd40e78575ddbca",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_emerald.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_garuda.mdl",
+      "size": 42120,
+      "sha256": "f673f480c5b50878ed2de88eeb66f7c8d11f6c3cc53f20441e9be156d92fa5ca",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_garuda.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_jakarta2020.mdl",
+      "size": 38136,
+      "sha256": "930d116208b9759853bea85c7c1a82a1ce9e681f5dc7f79c57386c62421ba074",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_jakarta2020.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_katana_akai.mdl",
+      "size": 67504,
+      "sha256": "d5ea70f4b339dacca5cf3a55905fd6983c72003588c83ee7b8cc8d6bd766e63c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_katana_akai.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_medal_gold.mdl",
+      "size": 55744,
+      "sha256": "8ba2043969b8662d448028da426d46de8e2d4b29958a6a8621554125a47e251a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_medal_gold.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_pegasus.mdl",
+      "size": 53696,
+      "sha256": "6d060bafd175a4f19816513625366716ec10296e0d77ba9a0b80dd394bc12484",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_pegasus.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_pejuang.mdl",
+      "size": 22152,
+      "sha256": "fe427d78845011b2789b5b9986df3d4a92f114146b8687cf45cf616e27c321b0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_pejuang.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_spider.mdl",
+      "size": 41144,
+      "sha256": "3266a2645a15a8f56bf1d24b981e710b62286cf8003fb69a568e0a79e613eb73",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_spider.mdl"
+    },
+    {
+      "path": "models\\pb\\accessories\\acc_tiger.mdl",
+      "size": 54644,
+      "sha256": "a6ca154e3e46613cd3ec6557b6e9497fad0a096773162eb362c0e966a6f79c8e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_tiger.mdl"
+    },
+    {
+      "path": "models\\pb\\weapons\\mars_saber\\v_mars_saber.mdl",
+      "size": 124284,
+      "sha256": "09d840890e2db5d23e0b3bb3a4fcda55826ca3d835f5fadaffb2063a01cc05ed",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\weapons\\mars_saber\\v_mars_saber.mdl"
+    },
+    {
+      "path": "models\\pb\\weapons\\saber\\v_saber.mdl",
+      "size": 155096,
+      "sha256": "048dd0b56ccd184101d2453778429f7f10efe3553826e0a51318d77475c35aaa",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\weapons\\saber\\v_saber.mdl"
+    },
+    {
+      "path": "models\\ui\\pbic_bottom_lit.png",
+      "size": 78643,
+      "sha256": "8fd444f8e5b17370e8e47621955cc77a6a1471b27d56e621f354a38072a6397c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_bottom_lit.png"
+    },
+    {
+      "path": "models\\ui\\pbic_decal_264.png",
+      "size": 75768,
+      "sha256": "c2799abcb9ceb66dc0f97bc0a23cce2b6054f0c5c56c292df1aa5cc5bc218570",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_decal_264.png"
+    },
+    {
+      "path": "models\\ui\\pbic_decal_279.png",
+      "size": 156269,
+      "sha256": "f7bb0888369132cf18d701d256fefc9da493f673bffc6731164a467bf0006acd",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_decal_279.png"
+    },
+    {
+      "path": "models\\ui\\pbic_glass_floor.png",
+      "size": 281384,
+      "sha256": "86c7c2180ebc9525180dde865d550f3e337c45a1a9a3fa117dacd5f0ca27a4d9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glass_floor.png"
+    },
+    {
+      "path": "models\\ui\\pbic_glow_237.png",
+      "size": 3164,
+      "sha256": "1ff483019bd9e995d0a83048beab4b74d5bd0296e5f11c428ca4b01a82f186da",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_237.png"
+    },
+    {
+      "path": "models\\ui\\pbic_glow_251.png",
+      "size": 2520,
+      "sha256": "e02db43093a40532a3b79f1a7be477bdc37a4d43df4daa4ecae0e64f0e238da7",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_251.png"
+    },
+    {
+      "path": "models\\ui\\pbic_glow_308.png",
+      "size": 5089,
+      "sha256": "f92d75f3be3ccad40d1dca0fd6eb3e68876b0e10909e6d00fba86746ea264104",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_308.png"
+    },
+    {
+      "path": "models\\ui\\pbic_glow_322.png",
+      "size": 5954,
+      "sha256": "935d8680e708d0a06ff62602a2e77c45f31a7dfcdfecaa6acdbba58053552177",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_322.png"
+    },
+    {
+      "path": "models\\ui\\pbic_glow_335.png",
+      "size": 9681,
+      "sha256": "6fea810e1004429386b60c48d222a7d10a2825f673986802421cae54cfda9d66",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_335.png"
+    },
+    {
+      "path": "models\\ui\\pbic_glow_375.png",
+      "size": 3490,
+      "sha256": "a1f66bcf701a513ccbd99df158a295cb2211aa5a58179a31ecfd279ba2945fd0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_375.png"
+    },
+    {
+      "path": "models\\ui\\pbic_glow_388.png",
+      "size": 270582,
+      "sha256": "d3b80827e51a668e3ee2edf12691e7e9039e585f0d7f0e942566aa868f3516de",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_388.png"
+    },
+    {
+      "path": "models\\ui\\pbic_screen_163.png",
+      "size": 860995,
+      "sha256": "de2e0e1b491f1764b6e544aac25659528d1f2f37b5f4757ffd0971c800c317d8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_screen_163.png"
+    },
+    {
+      "path": "models\\ui\\pbic_screen_189.png",
+      "size": 305234,
+      "sha256": "492850d9f4cd9ff050f6ea284d6718828b7bed52042a0cd68ece6d883740ef5c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_screen_189.png"
+    },
+    {
+      "path": "models\\ui\\pbic_screen_199.png",
+      "size": 1953766,
+      "sha256": "997ffa4d1246191e0bb450702854ac35bef4b1803ef1371f89f30dd113ca17cb",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_screen_199.png"
+    },
+    {
+      "path": "models\\ui\\pbic_world_lit.png",
+      "size": 3824742,
+      "sha256": "689585916a2dfbb8f4b54240df4412087c1c9667dcb2577b84e499b77f2b17ab",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_world_lit.png"
+    },
+    {
+      "path": "models\\ui\\pbic_world_refl.png",
+      "size": 3025312,
+      "sha256": "dd202b4c07df9243e141c9b50194bf095b74b6838a8f9f963137a14f0b0c8db9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_world_refl.png"
+    },
+    {
+      "path": "models\\ui\\showroom.mdl",
+      "size": 2597244,
+      "sha256": "53bd53635844d0a893f65cb6ae424386f6203fca2a253ae05b0d55c7302504bf",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\showroom.mdl"
+    },
+    {
+      "path": "overviews\\pb_shootingrange.png",
+      "size": 58903,
+      "sha256": "3264fd897bf357e984ee644371a79628b40c14ac581785f9f3aa8c94821c3046",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews\\pb_shootingrange.png"
+    },
+    {
+      "path": "overviews\\pb_shootingrange.txt",
+      "size": 186,
+      "sha256": "45abc7b6344cc9d2a876991292076df55cb54a312c026c7bb9583b046474e5e1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews\\pb_shootingrange.txt"
+    },
+    {
+      "path": "overviews\\pb_trainingcamp.png",
+      "size": 73426,
+      "sha256": "30d8fecdcbf4185a90a7ffa733049b0dcf159fad9a2bf1e672b14d54658baa98",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews\\pb_trainingcamp.png"
+    },
+    {
+      "path": "overviews\\pb_trainingcamp.txt",
+      "size": 234,
+      "sha256": "45e110354183f1975e2588480fbfec3d4febfa07946730d976fb77b8ac8009a0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews\\pb_trainingcamp.txt"
+    },
+    {
+      "path": "practice.cfg",
+      "size": 771,
+      "sha256": "0bb69627a32809d5178e94f029799531e9b9d57a223f49e8248009beb82045a9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/practice.cfg"
+    },
+    {
+      "path": "shop_catalog.ini",
+      "size": 113677,
+      "sha256": "2fb4522a625b22ebbba22f4fcfc745a3b5eb42ca996b03487cdacb61fc319af0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/shop_catalog.ini"
+    },
+    {
+      "path": "sound\\effect\\MV_Ann_Bomb_Exploded.wav",
+      "size": 120010,
+      "sha256": "c4faa21856227ef8e070ea6b80aa756d481c6eb0ffb9aebbdaa014eea3fb3391",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/sound\\effect\\MV_Ann_Bomb_Exploded.wav"
+    },
+    {
+      "path": "touch\\buymenu.cfg",
+      "size": 14209,
+      "sha256": "1fb2469657f69380f65d712b667f0d197e356fe21482e2402e3a1bf8a38ca18b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/touch\\buymenu.cfg"
+    }
+  ]
 }
