@@ -1,25 +1,25 @@
 {
-  "version_name": "1.0.5",
+  "version_name": "1.0.6",
   "min_apk_version": 1,
-  "updated_at": "2026-12-07T13:52:42.118Z",
-  "changelog": "Update v1.0.5: Radio left-panel rework, Settings mobile & Crosshair preview, Shop/Inventory Accessory & Namecard fix, M7 killfeed fix, Ragdoll & weapon FX/idles/skins + ShootingRange/TrainingCamp skybox",
+  "updated_at": "2026-12-07T18:02:10.487Z",
+  "changelog": "v1.0.6: Fix lobby text, showroom lighting/feet, crosshair, sight dot, FOV, swipeable radio, 3D laser, voucher/myinfo/buymenu",
   "files": [
     {
       "path": "dlls/libcspb_server_android_arm64.so",
-      "size": 4948392,
-      "sha256": "68eb80ff9c5463b6451fa88b933fae96f9c63ca46ee877e4123183f2a75fefc3",
+      "size": 4948680,
+      "sha256": "b36516ad09b53055c53fc99b9ff9eb27192d0b803e71cce7c2ffcd5031fd4d22",
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/dlls/libcspb_server_android_arm64.so"
     },
     {
       "path": "cl_dlls/libcspb_client_android_arm64.so",
-      "size": 3743440,
-      "sha256": "aee3b8d5be33271d19669a48deb0ca1e73a82151ee006b64cf715017862cbcde",
+      "size": 3744376,
+      "sha256": "d4bdc47c55832d5b24928267b1ecc5f2a0001e6c7651233b53f3c8e85e258094",
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libcspb_client_android_arm64.so"
     },
     {
       "path": "cl_dlls/libmenu.so",
-      "size": 24666640,
-      "sha256": "0b0eb66914d88ecfc00ad53e0840f2fc59150b51fc231723a0edbc96deecb3fc",
+      "size": 24662064,
+      "sha256": "80a1fb08af57cef6ab3dfb539938e6183715e2ec88848018daddca0a60a80b05",
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libmenu.so"
     },
     {
