@@ -1,26 +1,152 @@
 {
-  "version_name": "1.0.4",
+  "version_name": "1.0.5",
   "min_apk_version": 1,
-  "updated_at": "2026-12-06T15:30:01.105Z",
-  "changelog": "Optimasi data -889 MB (hapus legacy models/billflx & duplikat) + levelshots PNG, fix w_model senjata jatuh rata di lantai, fix fisika helm jatuh tidak meluncur, fix mayat mati di udara jatuh ke tanah (human & bot), sinkronisasi versi v1.0.4",
+  "updated_at": "2026-12-07T13:52:42.118Z",
+  "changelog": "Update v1.0.5: Radio left-panel rework, Settings mobile & Crosshair preview, Shop/Inventory Accessory & Namecard fix, M7 killfeed fix, Ragdoll & weapon FX/idles/skins + ShootingRange/TrainingCamp skybox",
   "files": [
     {
-      "path": "cl_dlls\\libcspb_client_android_arm64.so",
-      "size": 3523984,
-      "sha256": "0bf05c9082e8bb07460a5e2dbfe455a72a1f995bf7e5a7fe5b5e221328b0cbb8",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls\\libcspb_client_android_arm64.so"
+      "path": "dlls/libcspb_server_android_arm64.so",
+      "size": 4948392,
+      "sha256": "68eb80ff9c5463b6451fa88b933fae96f9c63ca46ee877e4123183f2a75fefc3",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/dlls/libcspb_server_android_arm64.so"
     },
     {
-      "path": "cl_dlls\\libmenu.so",
-      "size": 23908992,
-      "sha256": "d2b4b104781ceed46bcba6675e8c9100e5b4f15e27ce3dc6d16069e2ee731b99",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls\\libmenu.so"
+      "path": "cl_dlls/libcspb_client_android_arm64.so",
+      "size": 3743440,
+      "sha256": "aee3b8d5be33271d19669a48deb0ca1e73a82151ee006b64cf715017862cbcde",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libcspb_client_android_arm64.so"
     },
     {
-      "path": "dlls\\libcspb_server_android_arm64.so",
-      "size": 4727528,
-      "sha256": "c12a92cdbfdb85121956acb71d7feb4492d070e8cf9efcd9eb93396047b6fbad",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/dlls\\libcspb_server_android_arm64.so"
+      "path": "cl_dlls/libmenu.so",
+      "size": 24666640,
+      "sha256": "0b0eb66914d88ecfc00ad53e0840f2fc59150b51fc231723a0edbc96deecb3fc",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libmenu.so"
+    },
+    {
+      "path": "active_weapons.txt",
+      "size": 3033,
+      "sha256": "0373e4a11c9e5570e1af25bd4b3b36239c26049173db441838470def9e57f96f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/active_weapons.txt"
+    },
+    {
+      "path": "custom/maps/crackdown_2.cfg",
+      "size": 724,
+      "sha256": "9876c3f4548472d9cadbfd35712eac284961dda564a670fce5f1a4efab1a2ab1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/crackdown_2.cfg"
+    },
+    {
+      "path": "custom/maps/crackdown_deserted.cfg",
+      "size": 732,
+      "sha256": "8e11c2d7750d6a97d2902b334ee1c1b91c067ce2579eaf6f6fc8bbaefb011ae8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/crackdown_deserted.cfg"
+    },
+    {
+      "path": "custom/maps/dm_dsquad_cspb.cfg",
+      "size": 723,
+      "sha256": "8fe6102bf9240f6f335cec15ec3c45f2a1b182bc5a9476e24c0f2e41f66f05dd",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/dm_dsquad_cspb.cfg"
+    },
+    {
+      "path": "custom/maps/downtown.cfg",
+      "size": 724,
+      "sha256": "3e7d81f74fb0a42fe36154b6acec7545442985e7513c3e9623355973baf8f3f4",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/downtown.cfg"
+    },
+    {
+      "path": "custom/maps/midnight_zone.cfg",
+      "size": 713,
+      "sha256": "b13f7f474173b63c7af4899510d9b725ebc8e370b0fb9e82b3315ef72e8e497a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/midnight_zone.cfg"
+    },
+    {
+      "path": "custom/maps/pb_burning_hall.cfg",
+      "size": 729,
+      "sha256": "b344cf13dd97455a0c588bdde65d927df8077706300434baba69c24425fc3eb4",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_burning_hall.cfg"
+    },
+    {
+      "path": "custom/maps/pb_crackdown.cfg",
+      "size": 720,
+      "sha256": "194ebf43291650a01012a8221bbd6f6e91237d09c4330e8cf904e23a90b2a3de",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_crackdown.cfg"
+    },
+    {
+      "path": "custom/maps/pb_crackdown2.cfg",
+      "size": 721,
+      "sha256": "36ca051639fd9e63621d86b6597061b2152e4fa3122d7afaed55d28e478fb26d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_crackdown2.cfg"
+    },
+    {
+      "path": "custom/maps/pb_library.cfg",
+      "size": 728,
+      "sha256": "a076d02dde730e53c535e7fcbd28ea658514842bf540b20fa8b2fdb2bed80b95",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_library.cfg"
+    },
+    {
+      "path": "custom/maps/pb_luxville.cfg",
+      "size": 728,
+      "sha256": "b46091ef62f22763dbf972ef9bba19b5c318b22d69c664d06ba3cc9b4c79a908",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_luxville.cfg"
+    },
+    {
+      "path": "custom/maps/pb_midtown.cfg",
+      "size": 723,
+      "sha256": "e7a149e30ccb7bc3900324afeddab7d190f019a03f3af36862d05525048758d2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_midtown.cfg"
+    },
+    {
+      "path": "custom/maps/pb_mini_indonesia.cfg",
+      "size": 735,
+      "sha256": "b2ccc66c6445f9652db28f3545b9f0c45e4e80700bbed9d74456f75d2fcd69ec",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_mini_indonesia.cfg"
+    },
+    {
+      "path": "custom/maps/pb_mstation.cfg",
+      "size": 729,
+      "sha256": "7e56a43790655bf0972250b68f76ab78abd406531ccbf1763eaef23cb4f8fb72",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_mstation.cfg"
+    },
+    {
+      "path": "custom/maps/pb_portacaba.cfg",
+      "size": 723,
+      "sha256": "569ac7293794bdd7a86e5e522c0ce422a347670b80ef2d088ead8b170dae1965",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_portacaba.cfg"
+    },
+    {
+      "path": "custom/maps/pb_redrock.cfg",
+      "size": 722,
+      "sha256": "3944abd0220300e2087699ae0e5e88c9ef917d7ce5f02a8021dd3c29c2fb71d5",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_redrock.cfg"
+    },
+    {
+      "path": "custom/maps/pb_saintmansion.cfg",
+      "size": 721,
+      "sha256": "c139e164a1a894ac24ea484ee6b8f6f36ec423351bf516246269f50af90b6221",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_saintmansion.cfg"
+    },
+    {
+      "path": "custom/maps/pb_shootingrange.cfg",
+      "size": 776,
+      "sha256": "3dcbb420139a230929476dcd41b5f735d9049d2f201af237039c71373db7e938",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_shootingrange.cfg"
+    },
+    {
+      "path": "custom/maps/pb_trainingcamp.cfg",
+      "size": 880,
+      "sha256": "e915f7df3a5c6ffb123dbc4cd7e560774acd385c080cab0279e4652657c54986",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/pb_trainingcamp.cfg"
+    },
+    {
+      "path": "custom/maps/redrock.cfg",
+      "size": 719,
+      "sha256": "4edd4e070863f585f91dd5b737b447225f7d25be4cd0f5c73e2dfe4e1fc09ffd",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/redrock.cfg"
+    },
+    {
+      "path": "custom/maps/saint_mansion.cfg",
+      "size": 719,
+      "sha256": "79e0493a25a3a3ffd753003a552ccc13fea163c335fe47d79edc6117f7779dc2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/custom/maps/saint_mansion.cfg"
     },
     {
       "path": "gameinfo.txt",
@@ -29,232 +155,640 @@
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gameinfo.txt"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_blackcat.png",
+      "path": "gfx/billflx/accessories/acc_blackcat.png",
       "size": 5282,
       "sha256": "179751b097df2be670aeabb559e5070b2965f602aa1f0ff111a647b2f5bdbc4c",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_blackcat.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_blackcat.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_butterfly_blue.png",
+      "path": "gfx/billflx/accessories/acc_butterfly_blue.png",
       "size": 6688,
       "sha256": "25fe7d3108a872d8c6d177cc3aeb37c9c2293a83417097d4f0af4ff423952941",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_butterfly_blue.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_butterfly_blue.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_cendrawasih.png",
+      "path": "gfx/billflx/accessories/acc_cendrawasih.png",
       "size": 3023,
       "sha256": "1a8e45db2958be88c00adaf6ea6d1baba60f5f23d3d1fc98781ab1c770ea3e62",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_cendrawasih.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_cendrawasih.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_emerald.png",
+      "path": "gfx/billflx/accessories/acc_emerald.png",
       "size": 7015,
       "sha256": "7ca120e7da4c3eb9aed17569904145149dd6ba1a307b083f3a6b2b83d0426173",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_emerald.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_emerald.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_garuda.png",
+      "path": "gfx/billflx/accessories/acc_garuda.png",
       "size": 7340,
       "sha256": "2ce6549642fe9c744b29fbee804c1dae01d873208202d53749a7c6304806878b",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_garuda.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_garuda.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_jakarta2020.png",
+      "path": "gfx/billflx/accessories/acc_jakarta2020.png",
       "size": 2481,
       "sha256": "9fe0dc1c0c8f0e4d93194af808bdbe0b94d44c508a9ab3dfc2c790f6ad4775fb",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_jakarta2020.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_jakarta2020.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_katana_akai.png",
+      "path": "gfx/billflx/accessories/acc_katana_akai.png",
       "size": 5209,
       "sha256": "9662db2882f0e38b43c2d3a68145c5c6a938a80b9f7dab6fcdad7ad17844462d",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_katana_akai.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_katana_akai.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_medal_gold.png",
+      "path": "gfx/billflx/accessories/acc_medal_gold.png",
       "size": 7229,
       "sha256": "8231d97e0611c6a2f24fd91b2c4d11e363d9919a78eccbbfb421356884070e18",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_medal_gold.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_medal_gold.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_pegasus.png",
+      "path": "gfx/billflx/accessories/acc_pegasus.png",
       "size": 4310,
       "sha256": "c9e72025fd65e977b7020c6ef58e6c38b02dd3438fc2eb861c913e13564da906",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_pegasus.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_pegasus.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_pejuang.png",
+      "path": "gfx/billflx/accessories/acc_pejuang.png",
       "size": 5934,
       "sha256": "71ce15046cfe7b0a9a6bb9e6dfcdc06e6ceea15f0b6262b0f87e0574549d365f",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_pejuang.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_pejuang.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_spider.png",
+      "path": "gfx/billflx/accessories/acc_spider.png",
       "size": 4592,
       "sha256": "0a27e6fc1931ea1076542380a95bbb2703b99bbb904d174f3e17a97349c68ffe",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_spider.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_spider.png"
     },
     {
-      "path": "gfx\\billflx\\accessories\\acc_tiger.png",
+      "path": "gfx/billflx/accessories/acc_tiger.png",
       "size": 3523,
       "sha256": "df2387c331a9ef68aa5dbf62624e64f74ebf9e00ea77a69d8e7483c1d2e040ee",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\accessories\\acc_tiger.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/accessories/acc_tiger.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_01.png",
+      "path": "gfx/billflx/gifname/nc_01.png",
       "size": 79113,
       "sha256": "db926057bc104925df99d1c25e743037768f83e56ffa7bef00393968ed16fce7",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_01.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_01.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_01_icon.png",
+      "path": "gfx/billflx/gifname/nc_01_icon.png",
       "size": 15020,
       "sha256": "7723d2c65879cdd44f5307f98854114cf29f7e61c822044a343e68d4b303679e",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_01_icon.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_01_icon.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_02.png",
+      "path": "gfx/billflx/gifname/nc_02.png",
       "size": 126074,
       "sha256": "8be775a2133d2b3dc5ab68e2acee66ed2881dc2a0fc08d20a3469502bc93f5af",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_02.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_02.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_02_icon.png",
+      "path": "gfx/billflx/gifname/nc_02_icon.png",
       "size": 14448,
       "sha256": "067a47810a5834b7e3fbacbabbc737c3cbfb57a3587ba7c847cd6b838137927b",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_02_icon.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_02_icon.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_03.png",
+      "path": "gfx/billflx/gifname/nc_03.png",
       "size": 102195,
       "sha256": "719318873e8cb01a1392af4a03a251221d8ce18ce9a427d4d082f660dcc49afd",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_03.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_03.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_03_icon.png",
+      "path": "gfx/billflx/gifname/nc_03_icon.png",
       "size": 15450,
       "sha256": "2287950840e0f6a6e17dcfc0ed6bc9ba855a64346a15b44f2bc3d2df1d57ddc8",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_03_icon.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_03_icon.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_04.png",
+      "path": "gfx/billflx/gifname/nc_04.png",
       "size": 52879,
       "sha256": "e449ecb41fff469acba101295854177816e50719f4f3525ef9727f97742ffdea",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_04.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_04.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_04_icon.png",
+      "path": "gfx/billflx/gifname/nc_04_icon.png",
       "size": 9059,
       "sha256": "7c1e76685ebe4781346c4ebd25792c7f9747f47750bd9d7d107e65810d8d3df2",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_04_icon.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_04_icon.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_05.png",
+      "path": "gfx/billflx/gifname/nc_05.png",
       "size": 56284,
       "sha256": "7a8a165e0fdf93602ec788ea139aa60c309bc00f1b71489d9b47e54425372c16",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_05.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_05.png"
     },
     {
-      "path": "gfx\\billflx\\gifname\\nc_05_icon.png",
+      "path": "gfx/billflx/gifname/nc_05_icon.png",
       "size": 11540,
       "sha256": "d4c2625fa37427a7226799a437a60eab3159003dc31d505fc500769f65dabf14",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx\\billflx\\gifname\\nc_05_icon.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/gifname/nc_05_icon.png"
     },
     {
-      "path": "levelshots\\crackdown_2_16x9.png",
+      "path": "gfx/billflx/weapons/ak_sopmod_brcamo.png",
+      "size": 37853,
+      "sha256": "d38d2a3dbebe3eeb2cfb7b63ee30e431c5930ad019947d06afac480f9f29fbf0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/ak_sopmod_brcamo.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/ak_sopmod_kingcobra.png",
+      "size": 35893,
+      "sha256": "c3bc27cda026c4fb50aca5a16174b934d3672841d75ee19e30c8214602df7aaa",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/ak_sopmod_kingcobra.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/ak_sopmod_medical.png",
+      "size": 40269,
+      "sha256": "045181b9b576cd88122d6bf89382ea0f6b41ff119ca9b0eb054149dc3e754009",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/ak_sopmod_medical.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/ak_sopmod_sakura.png",
+      "size": 45543,
+      "sha256": "3ed3ec4085bb83be71f3dfe222a38a93950a631295dc5154af680e61ea1d2b6c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/ak_sopmod_sakura.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/ak47_comic.png",
+      "size": 50334,
+      "sha256": "82b55c3f5581e01006c97023984a544ca8eb277876c8e8efcd38d4f631e4e18a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/ak47_comic.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/apc_alien.png",
+      "size": 42482,
+      "sha256": "539c75d91032e8c3f79140d76d257144c3aeafb377c4b8c5986cd6d48204db64",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/apc_alien.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/apc_bolt.png",
+      "size": 48009,
+      "sha256": "40b9ce83880ba8e8a2f574b8b4221d22b1ae872310dd97bcd43b0bd68e896785",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/apc_bolt.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/apc_gold.png",
+      "size": 40090,
+      "sha256": "4f78b8322787b004835d5fda1226e6ceed37117fe0709a1f50181c6060afe1de",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/apc_gold.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/aug_a3_alien.png",
+      "size": 61733,
+      "sha256": "087d967361424e2a25cfbfa21d625fb78b7e55d6e6e19257caaeefdc8f261134",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/aug_a3_alien.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/aug_a3_aquarium.png",
+      "size": 92100,
+      "sha256": "7a0c02d04ae4b7dd78148f92871039e77d132d1942f95b108ef7827293962540",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/aug_a3_aquarium.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/aug_a3_beach.png",
+      "size": 92224,
+      "sha256": "01c43cd2329b6de2961d7a0928c705ad74fe216fc3e132ac7631a1d24e95cb6c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/aug_a3_beach.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/aug_a3_bolt.png",
+      "size": 73022,
+      "sha256": "0715f6c7841239d2251fe9628c5a31e347b5d7845722645dc4ec9f5037004ce9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/aug_a3_bolt.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/aug_a3_comic.png",
+      "size": 84669,
+      "sha256": "c1c07728fc1b08e4f3ba6cf8afd29ef782bbf39810097e58c2f85c7eb5791d94",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/aug_a3_comic.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/aug_a3_midnight2.png",
+      "size": 70721,
+      "sha256": "137c0d58c95b5f9cc47f7ddbb30bfad0c5c580b41b87645bb73c1e4f3c409530",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/aug_a3_midnight2.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/aug_a3_sakura.png",
+      "size": 74954,
+      "sha256": "01775bbc1858dfb1648ca979242ef80a92abf42399f4fc9901ef0593c54e3c5c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/aug_a3_sakura.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/cheytac_alien.png",
+      "size": 28604,
+      "sha256": "e53139cdd077a88662c525fa0de2ae85d4423276f84b4607736293070f168a86",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/cheytac_alien.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/cheytac_obsidian.png",
+      "size": 32841,
+      "sha256": "731946d4b24692b6967aa346cbe605f9edec024357cbccf15deefe158784adcf",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/cheytac_obsidian.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/cheytac_paladin.png",
+      "size": 35100,
+      "sha256": "34dd996987d30f14d472db15a53cdd5f1ebc1d7d897dc757159d390bcbc1294a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/cheytac_paladin.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/gas_bomb.png",
+      "size": 28998,
+      "sha256": "3f76d9e10c24b25e673f3744c5559ae1396294ead513f5a55d22c6f3877c28b6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/gas_bomb.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/gasbomb.png",
+      "size": 28998,
+      "sha256": "3f76d9e10c24b25e673f3744c5559ae1396294ead513f5a55d22c6f3877c28b6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/gasbomb.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/gasbomb_melon.png",
+      "size": 28998,
+      "sha256": "3f76d9e10c24b25e673f3744c5559ae1396294ead513f5a55d22c6f3877c28b6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/gasbomb_melon.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/kar98k_glass.png",
+      "size": 28741,
+      "sha256": "b8ed4af77a7c933c4a217367e08539a5c004c9ca8327ba7e30dcb941e44c8892",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/kar98k_glass.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/kar98k_gold.png",
+      "size": 30248,
+      "sha256": "b3db95bff1fa57e0c0cc8875a125f6ad62e9d51b7428b9358926de6cd6070a2d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/kar98k_gold.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/karambit_darkcrystal.png",
+      "size": 10991,
+      "sha256": "3dd2d60aa94cd17803b3cd84ba9d876505df882ed1a073d7f2185884f1c9a163",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/karambit_darkcrystal.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/karambit_glass.png",
+      "size": 11123,
+      "sha256": "98aa41edd6fb21478134b816ec2eab50a72d989bd1a072f3d675a5598ba48e92",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/karambit_glass.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/karambit_graffiti.png",
+      "size": 11257,
+      "sha256": "cf5942d1600327075d5e07c13e1077af08f231a4bf3970c78a21e215f077dc86",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/karambit_graffiti.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/kriss_sv_aquarium.png",
+      "size": 56615,
+      "sha256": "ee9975645f2b8592c94ab6210442082d62cabdda8bfb58427b11c46ec91dd984",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/kriss_sv_aquarium.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/kriss_sv_arcade.png",
+      "size": 48246,
+      "sha256": "8ca944d69e19b00729e21b90464d71ef6fd19b2bc6df4c38c99d999c68bf8709",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/kriss_sv_arcade.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/kriss_sv_barong.png",
+      "size": 49606,
+      "sha256": "f565db272cd3ebad4d94672c3b898889a872a2e9dc8083966c25825668b9432a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/kriss_sv_barong.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/kriss_sv_bolt.png",
+      "size": 46719,
+      "sha256": "5a0f4e30c5a937b169b85071aa06eaaff46da5a0388c6df34fcadc082e6627b9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/kriss_sv_bolt.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/kriss_sv_comic.png",
+      "size": 48886,
+      "sha256": "a03b04aa6a1aa383786e1feacffbd8bfe11586eb6d23effd2d3374419041549a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/kriss_sv_comic.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/m1887_beach.png",
+      "size": 40631,
+      "sha256": "833a53b54f49ba129afd616bd3be5370be180edb13863a1842cd94d8a9f4b9c3",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/m1887_beach.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/m1887_beast.png",
+      "size": 32212,
+      "sha256": "08d814d87c95d24d40682c7df4928440ece0c469c59eef12cae3e770c8c8e8eb",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/m1887_beast.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/m1887_comic.png",
+      "size": 39544,
+      "sha256": "6706557faad5bbb9651f608924ca246d963438ff5229aeda70f248ab39756d82",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/m1887_comic.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/oa93_aquarium.png",
+      "size": 61077,
+      "sha256": "aa05837267e4d9d12e80227897dc5a5b68b40139418d979338b543eec76ef1fd",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/oa93_aquarium.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/oa93_beyond.png",
+      "size": 43583,
+      "sha256": "4106c7201578148567826c8a38ec48561153d56e31ba480dde7b07deb1d0b56d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/oa93_beyond.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/oa93_gold.png",
+      "size": 39344,
+      "sha256": "0827553bb66251c102082fa0eeeccceb1f0031434de4674cbdc74cb76c6929eb",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/oa93_gold.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/p90_acrylic.png",
+      "size": 64933,
+      "sha256": "16b3ed12761b0a7fa5c7ea94cf267d74fd266c744c93d4fb39f813144122eab0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/p90_acrylic.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/p90_alien.png",
+      "size": 62234,
+      "sha256": "99d834605c4b407cdf45ebd05b81d0659266e3c4856e50d1637afe7e0e836cc0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/p90_alien.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/sc2010_bloodmoon.png",
+      "size": 57312,
+      "sha256": "fb24f930b444d76dba68b08f85367fb4282fb43da42123fe51c61908c4e5274d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/sc2010_bloodmoon.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/sc2010_bolt.png",
+      "size": 50800,
+      "sha256": "6554df9a2e0c0bf3186ee8b38d408dbc50a34a05ff7f70b693acc511b2410bdb",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/sc2010_bolt.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/sc2010_gold.png",
+      "size": 44746,
+      "sha256": "180f13cfb3f27212753f9e7f4897ec6e14bda7339684b0c9908f5e6ce8390f1e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/sc2010_gold.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/t77.png",
+      "size": 64373,
+      "sha256": "c36cd5411d50928a5dad00813bbd2623bcf3e4b2ba675833cd4d56bb9fbc734e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/t77.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/t77_2.png",
+      "size": 64373,
+      "sha256": "c36cd5411d50928a5dad00813bbd2623bcf3e4b2ba675833cd4d56bb9fbc734e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/t77_2.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/t77_alien.png",
+      "size": 26603,
+      "sha256": "5aff61ddbcf7542164e08d560ff280200f72bd5e94c357827c0c52a10d7080ee",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/t77_alien.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/t77_comic.png",
+      "size": 32575,
+      "sha256": "50e78f74a57c6569493a82f9f61f57a9bbd1b5c3ae9503953d66d9a658821c24",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/t77_comic.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/t77_gold.png",
+      "size": 19070,
+      "sha256": "fe424b137c91d31bfe77675fda681940d739e883101c74ef9fcecba06a860543",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/t77_gold.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/t77_squid.png",
+      "size": 24876,
+      "sha256": "f97c53566e4c45fef6f7e86b5397b769f88fbfe9fff230b859b06d166929b4af",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/t77_squid.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/tactilite_bluediamond.png",
+      "size": 33586,
+      "sha256": "58b1da5ce1a250e7decf8f91964a1df30ac6ef5b0ea6990dff18889657362cd9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/tactilite_bluediamond.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/tactilite_bolt.png",
+      "size": 30612,
+      "sha256": "1a58a926c588a2b451e67aa2b218a9a99f570c5ac7cf44b62296cbce5bbf57ea",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/tactilite_bolt.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/tactilite_graffiti.png",
+      "size": 32608,
+      "sha256": "5eab159832c206cc2568bf1c7e82d81b6d29dae4047fe96cd2e2c11d3d9a1236",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/tactilite_graffiti.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/watermelon.png",
+      "size": 28998,
+      "sha256": "3f76d9e10c24b25e673f3744c5559ae1396294ead513f5a55d22c6f3877c28b6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/watermelon.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/zombie_s_alien.png",
+      "size": 32839,
+      "sha256": "78d3a7775601fc7b23a0da56dd0003ff006843e996ed858caf320b1a65c369d0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/zombie_s_alien.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/zombie_s_bloodmoon.png",
+      "size": 41501,
+      "sha256": "8b9fdf37a3392c53594f63574316cfc898856891cdf1e3ceff2750effbe0d36d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/zombie_s_bloodmoon.png"
+    },
+    {
+      "path": "gfx/billflx/weapons/zombie_s_inferno.png",
+      "size": 35443,
+      "sha256": "c69602b280d8e11965d0b9905dd69c53b714e6c649e64edf8c3203d24203f1e8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/billflx/weapons/zombie_s_inferno.png"
+    },
+    {
+      "path": "gfx/env/pb_shootingrangebk.tga",
+      "size": 786450,
+      "sha256": "f04c6814c2d4a1e5df9b5d46945c2accd4e5348ea578883b7c64f4e9e6107447",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_shootingrangebk.tga"
+    },
+    {
+      "path": "gfx/env/pb_shootingrangedn.tga",
+      "size": 12306,
+      "sha256": "9e0e20aec030540de7974d9f2495612978926f1fbf1234eca1a4bdcd40262209",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_shootingrangedn.tga"
+    },
+    {
+      "path": "gfx/env/pb_shootingrangeft.tga",
+      "size": 786450,
+      "sha256": "0dd0e0eac3c2b1dbb09d91c07473b525e3f3db2f966393742c2e33595f1acdd3",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_shootingrangeft.tga"
+    },
+    {
+      "path": "gfx/env/pb_shootingrangelf.tga",
+      "size": 786450,
+      "sha256": "e1f3c5bfe0686610599c685692a00db6c7ae5ce450c70cee435d6aba0c170373",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_shootingrangelf.tga"
+    },
+    {
+      "path": "gfx/env/pb_shootingrangert.tga",
+      "size": 786450,
+      "sha256": "3f11809a0ba84629a9091ad4bb01800c74e6ed1fda4b2d78baa628dc739ae554",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_shootingrangert.tga"
+    },
+    {
+      "path": "gfx/env/pb_shootingrangeup.tga",
+      "size": 786450,
+      "sha256": "f3723a6df6d288657de5cd99fcdf3f79c352d6226c6cdc726d061e9ed98b732b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_shootingrangeup.tga"
+    },
+    {
+      "path": "gfx/env/pb_trainingcampbk.tga",
+      "size": 786450,
+      "sha256": "07e4bf0645878b957cb40db14046a10fa00837f404dee54be7a03ce64e2c42a2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_trainingcampbk.tga"
+    },
+    {
+      "path": "gfx/env/pb_trainingcampdn.tga",
+      "size": 12306,
+      "sha256": "b1db800822d307f0d8261032c9d7e6682252b0a063f44aaee4327076f297b5d2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_trainingcampdn.tga"
+    },
+    {
+      "path": "gfx/env/pb_trainingcampft.tga",
+      "size": 786450,
+      "sha256": "e7e93df48d62cc04e687e23db36dcb24a2599cb9675d1035da34e6b2c704c7c7",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_trainingcampft.tga"
+    },
+    {
+      "path": "gfx/env/pb_trainingcamplf.tga",
+      "size": 786450,
+      "sha256": "6431b7d3c50ce231f8de1b6e7d1a1975d5ac532e08daa01dd9c8215b8505bffd",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_trainingcamplf.tga"
+    },
+    {
+      "path": "gfx/env/pb_trainingcamprt.tga",
+      "size": 786450,
+      "sha256": "5783aa31d70950a050255b4756cc0e11655410994a01c3e6e61309bda896fb70",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_trainingcamprt.tga"
+    },
+    {
+      "path": "gfx/env/pb_trainingcampup.tga",
+      "size": 786450,
+      "sha256": "f81eb54fde96ac5d5e38b2366cff9f2380ed49ef853397a2844199048d1fe1ec",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/gfx/env/pb_trainingcampup.tga"
+    },
+    {
+      "path": "levelshots/crackdown_2_16x9.png",
       "size": 1401515,
       "sha256": "e40a884bc59424c85f80c598ed53c0fb2a3c42a2b89b750a029c8b6bb9d8993f",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\crackdown_2_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/crackdown_2_16x9.png"
     },
     {
-      "path": "levelshots\\crackdown_deserted_16x9.png",
+      "path": "levelshots/crackdown_deserted_16x9.png",
       "size": 1230134,
       "sha256": "cae433067319a18311658f4ac1296a432678aa4a90c10acf12289818b1c87d98",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\crackdown_deserted_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/crackdown_deserted_16x9.png"
     },
     {
-      "path": "levelshots\\de_blowcity_cspb_16x9.png",
+      "path": "levelshots/de_blowcity_cspb_16x9.png",
       "size": 963866,
       "sha256": "a52eac810c3a458145d35b254309440d3ba9f2cc43cabeb915a09ec03b19fa8f",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\de_blowcity_cspb_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/de_blowcity_cspb_16x9.png"
     },
     {
-      "path": "levelshots\\dm_dsquad_cspb_16x9.png",
+      "path": "levelshots/dm_dsquad_cspb_16x9.png",
       "size": 1275247,
       "sha256": "5f80c47b0d72c2768f77c5b14b801caf7b4ff0491d463bd8c09ba72ab399e465",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\dm_dsquad_cspb_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/dm_dsquad_cspb_16x9.png"
     },
     {
-      "path": "levelshots\\downtown_16x9.png",
+      "path": "levelshots/downtown_16x9.png",
       "size": 1773636,
       "sha256": "3269e30770b9659b3ed92cb4030592ce8c1dd997220151bf9fbb4ef7016cb061",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\downtown_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/downtown_16x9.png"
     },
     {
-      "path": "levelshots\\midnight_zone_16x9.png",
+      "path": "levelshots/midnight_zone_16x9.png",
       "size": 1061476,
       "sha256": "2cc7499573517fa92e085fa8c037d98bd2b15f1930ee3b3a019da071b3df24cd",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\midnight_zone_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/midnight_zone_16x9.png"
     },
     {
-      "path": "levelshots\\pb_ampera_bridge_16x9.png",
+      "path": "levelshots/pb_ampera_bridge_16x9.png",
       "size": 52310,
       "sha256": "9e6acf596705b52f905b5083ca0583e609de90d4e75112f2eba9cfc8cbd257c5",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_ampera_bridge_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/pb_ampera_bridge_16x9.png"
     },
     {
-      "path": "levelshots\\pb_burning_hall_16x9.png",
+      "path": "levelshots/pb_burning_hall_16x9.png",
       "size": 1270786,
       "sha256": "5623ecd686d6e3ebd79a18b9d0c85ffbdb497d284247721920b6b563ac8684ef",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_burning_hall_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/pb_burning_hall_16x9.png"
     },
     {
-      "path": "levelshots\\pb_library_16x9.png",
+      "path": "levelshots/pb_library_16x9.png",
       "size": 1256762,
       "sha256": "1a3d7d83b792ebde35030a27cd9f7bb192e95fcb1719b958d81e901f06444758",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_library_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/pb_library_16x9.png"
     },
     {
-      "path": "levelshots\\pb_luxville_16x9.png",
+      "path": "levelshots/pb_luxville_16x9.png",
       "size": 1161350,
       "sha256": "0b0049d77b1e78f036d83178b671ae608b56deaf101e6634bec8ebfcb28d7345",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_luxville_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/pb_luxville_16x9.png"
     },
     {
-      "path": "levelshots\\pb_midtown_16x9.png",
+      "path": "levelshots/pb_midtown_16x9.png",
       "size": 1474779,
       "sha256": "1a6c893c1b43e29fb292b191ff00b188688fe95d9b6aa96262cc05fe85719666",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_midtown_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/pb_midtown_16x9.png"
     },
     {
-      "path": "levelshots\\pb_mini_indonesia_16x9.png",
+      "path": "levelshots/pb_mini_indonesia_16x9.png",
       "size": 1221990,
       "sha256": "fc132390ed6c6f262b03ed9b365b81786044103f0f2d6f0b3549af5ff16806e1",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_mini_indonesia_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/pb_mini_indonesia_16x9.png"
     },
     {
-      "path": "levelshots\\pb_mstation_16x9.png",
+      "path": "levelshots/pb_mstation_16x9.png",
       "size": 1265953,
       "sha256": "b8f41d230acbc6c7605ce36cf8fbfa1e11e7dcb40bc9aea9003cc36fd522dac1",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_mstation_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/pb_mstation_16x9.png"
     },
     {
-      "path": "levelshots\\pb_portacaba_16x9.png",
+      "path": "levelshots/pb_portacaba_16x9.png",
       "size": 1316168,
       "sha256": "5c47d95d9719973be9d8ebf3b3b66403b3f2231d6bee09ed2a96505fc3abcc8d",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\pb_portacaba_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/pb_portacaba_16x9.png"
     },
     {
-      "path": "levelshots\\redrock_16x9.png",
+      "path": "levelshots/pb_shootingrange_16x9.png",
+      "size": 1688188,
+      "sha256": "35d4b98c1b07796d5c6d634d74fcb8f74ce6625dd15d35924f5f82c21b65ea81",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/pb_shootingrange_16x9.png"
+    },
+    {
+      "path": "levelshots/redrock_16x9.png",
       "size": 1277967,
       "sha256": "03517faf256778d7c28680038b89478c05cc446c5476088999b0ee4df15e2c4f",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\redrock_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/redrock_16x9.png"
     },
     {
-      "path": "levelshots\\saint_mansion_16x9.png",
+      "path": "levelshots/saint_mansion_16x9.png",
       "size": 1258251,
       "sha256": "a0319be513278034348628eb336f854aa3172969734cd0ef2dfe053f50a92612",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots\\saint_mansion_16x9.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/levelshots/saint_mansion_16x9.png"
     },
     {
       "path": "liblist.gam",
@@ -263,226 +797,1636 @@
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/liblist.gam"
     },
     {
-      "path": "maps\\pb_shootingrange.bsp",
-      "size": 179512,
-      "sha256": "5030e65d1713419af1b496c09e463929e02cce24fbbd965c3d3e8d76bd4917a6",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps\\pb_shootingrange.bsp"
+      "path": "maps/crackdown_2.cfg",
+      "size": 895,
+      "sha256": "0d0edb4bf24e88136241dee28de1171492e9a6a18533bba8c45f563bfeb9fd69",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/crackdown_2.cfg"
     },
     {
-      "path": "maps\\pb_trainingcamp.bsp",
-      "size": 583328,
-      "sha256": "37c90b5dc767e8e39a8dbb990d09f53f937dd54e96f8a860c3336d07e4fca159",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps\\pb_trainingcamp.bsp"
+      "path": "maps/crackdown_deserted.cfg",
+      "size": 910,
+      "sha256": "0a3724d32626fe1d7bc4907e9978cbc3b091bbcfb918eda5e03a715e0184a66d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/crackdown_deserted.cfg"
     },
     {
-      "path": "models\\pb\\accessories\\acc_blackcat.mdl",
+      "path": "maps/dm_dsquad_cspb.cfg",
+      "size": 893,
+      "sha256": "630cab7a7ce43f4b554614d477bf9ac6d28140e1972c960fd1204c7a496e8450",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/dm_dsquad_cspb.cfg"
+    },
+    {
+      "path": "maps/downtown.cfg",
+      "size": 895,
+      "sha256": "8c86718afcb9f174ce16ff47175977e44f39415f169ebb4ff83449877bd4d4ff",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/downtown.cfg"
+    },
+    {
+      "path": "maps/midnight_zone.cfg",
+      "size": 887,
+      "sha256": "d3ca727a5dce576d50e92a4fef6fa220aeca131422a8188cdcbfa74cf0e1e7ae",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/midnight_zone.cfg"
+    },
+    {
+      "path": "maps/pb_burning_hall.cfg",
+      "size": 902,
+      "sha256": "ffd7521e684fda54534fd6841751e38be6a1fed40cca37143879c3aed847d2b0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_burning_hall.cfg"
+    },
+    {
+      "path": "maps/pb_crackdown.cfg",
+      "size": 891,
+      "sha256": "1b1705bc334eb7506a4bc07bd3d60c0f98cd59f4b8f165e8820f47a18f0343a6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_crackdown.cfg"
+    },
+    {
+      "path": "maps/pb_crackdown2.cfg",
+      "size": 892,
+      "sha256": "511fb4bb441ec91fac9678953de53bcd56512267d01f33bd92f5f5083379052e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_crackdown2.cfg"
+    },
+    {
+      "path": "maps/pb_library.cfg",
+      "size": 904,
+      "sha256": "9a533c7b47326fc5384e86107db6efbe904dc8a797d1be1c37aa6871b12a3068",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_library.cfg"
+    },
+    {
+      "path": "maps/pb_luxville.cfg",
+      "size": 898,
+      "sha256": "6adbd414194f5f39392450ca31ef819388eec26811388928941863d48dd9abb6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_luxville.cfg"
+    },
+    {
+      "path": "maps/pb_midtown.cfg",
+      "size": 897,
+      "sha256": "fd8f2c736df18dd7730a238341576e0a79cbab3a0aabcbc35a45347147229d2c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_midtown.cfg"
+    },
+    {
+      "path": "maps/pb_mini_indonesia.cfg",
+      "size": 1085,
+      "sha256": "835dca99959f7bcb65b297af1632b5bd5cd7e62ea3ce9e0e9052c8096f33c6ae",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_mini_indonesia.cfg"
+    },
+    {
+      "path": "maps/pb_mstation.cfg",
+      "size": 897,
+      "sha256": "175baa53ec98342bb48e6a0f6659f5c05ddefb53decd216c8f08006a3e998352",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_mstation.cfg"
+    },
+    {
+      "path": "maps/pb_portacaba.cfg",
+      "size": 892,
+      "sha256": "b2461d6c518c4f453f6eac8400e3327635c5e64007631a948d3a22f51deb7bb5",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_portacaba.cfg"
+    },
+    {
+      "path": "maps/pb_redrock.cfg",
+      "size": 900,
+      "sha256": "1b7f6ebcfcb3fdb5fafa2106ee10da8eb43bdd480aec9d4052e7376094335f0a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_redrock.cfg"
+    },
+    {
+      "path": "maps/pb_saintmansion.cfg",
+      "size": 894,
+      "sha256": "f5f82bd190e4a88476e9142a4788f54824c5943eefd14d22f1b8be41bd4533c1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_saintmansion.cfg"
+    },
+    {
+      "path": "maps/pb_shootingrange.bsp",
+      "size": 179884,
+      "sha256": "c4bffcaef670dd1abf1e7fa088e1c28a363c4e19c9ed45f70c2f7bb71fe9cae9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_shootingrange.bsp"
+    },
+    {
+      "path": "maps/pb_shootingrange.cfg",
+      "size": 776,
+      "sha256": "3dcbb420139a230929476dcd41b5f735d9049d2f201af237039c71373db7e938",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_shootingrange.cfg"
+    },
+    {
+      "path": "maps/pb_trainingcamp.bsp",
+      "size": 583336,
+      "sha256": "ecdfc66686f24b954cdb26109673d50edf182646dae77ccab82156bc77c3c8ef",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_trainingcamp.bsp"
+    },
+    {
+      "path": "maps/pb_trainingcamp.cfg",
+      "size": 880,
+      "sha256": "e915f7df3a5c6ffb123dbc4cd7e560774acd385c080cab0279e4652657c54986",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/pb_trainingcamp.cfg"
+    },
+    {
+      "path": "maps/redrock.cfg",
+      "size": 897,
+      "sha256": "d71c837bf658e0660f8b9f3056a3ddd6ae9ab7e5396ae2f4128113a0bbf23b30",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/redrock.cfg"
+    },
+    {
+      "path": "maps/saint_mansion.cfg",
+      "size": 892,
+      "sha256": "80b5e5021a836ad49852c1fcaba8edb17e9990cb5594b62984949a7cab7b0628",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/maps/saint_mansion.cfg"
+    },
+    {
+      "path": "models/maps/pb_shootingrange.mdl",
+      "size": 1063588,
+      "sha256": "b51a0ed21ffe6de43856c78c6ea45d65f60fadaed726f6c5d68c07db585454aa",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/maps/pb_shootingrange.mdl"
+    },
+    {
+      "path": "models/maps/pb_trainingcamp.mdl",
+      "size": 2178052,
+      "sha256": "60171a108ebe415f792590b1f465b81b69d83677d845cac2ba87240c246cc651",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/maps/pb_trainingcamp.mdl"
+    },
+    {
+      "path": "models/pb/accessories/acc_blackcat.mdl",
       "size": 69984,
       "sha256": "c85cfb59fda6eb9c65c6b3dd342b4358e4e28595281edc1de16add0497fb3528",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_blackcat.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_blackcat.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_butterfly_blue.mdl",
+      "path": "models/pb/accessories/acc_butterfly_blue.mdl",
       "size": 94748,
       "sha256": "ba91cddb9a261348722599ed21b649bb58c3a58a763c0001c233b474e858a6cd",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_butterfly_blue.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_butterfly_blue.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_cendrawasih.mdl",
+      "path": "models/pb/accessories/acc_cendrawasih.mdl",
       "size": 85052,
       "sha256": "f5482f7584d5ddcfd92f79818f3c81e3f44a75b2c0214ef9c616bdecff62acae",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_cendrawasih.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_cendrawasih.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_emerald.mdl",
+      "path": "models/pb/accessories/acc_emerald.mdl",
       "size": 70384,
       "sha256": "06f1ec6ef5dceca0909fd2d8830a793a304f462811eaae693cd40e78575ddbca",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_emerald.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_emerald.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_garuda.mdl",
+      "path": "models/pb/accessories/acc_garuda.mdl",
       "size": 42120,
       "sha256": "f673f480c5b50878ed2de88eeb66f7c8d11f6c3cc53f20441e9be156d92fa5ca",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_garuda.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_garuda.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_jakarta2020.mdl",
+      "path": "models/pb/accessories/acc_jakarta2020.mdl",
       "size": 38136,
       "sha256": "930d116208b9759853bea85c7c1a82a1ce9e681f5dc7f79c57386c62421ba074",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_jakarta2020.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_jakarta2020.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_katana_akai.mdl",
+      "path": "models/pb/accessories/acc_katana_akai.mdl",
       "size": 67504,
       "sha256": "d5ea70f4b339dacca5cf3a55905fd6983c72003588c83ee7b8cc8d6bd766e63c",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_katana_akai.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_katana_akai.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_medal_gold.mdl",
+      "path": "models/pb/accessories/acc_medal_gold.mdl",
       "size": 55744,
       "sha256": "8ba2043969b8662d448028da426d46de8e2d4b29958a6a8621554125a47e251a",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_medal_gold.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_medal_gold.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_pegasus.mdl",
+      "path": "models/pb/accessories/acc_pegasus.mdl",
       "size": 53696,
       "sha256": "6d060bafd175a4f19816513625366716ec10296e0d77ba9a0b80dd394bc12484",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_pegasus.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_pegasus.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_pejuang.mdl",
+      "path": "models/pb/accessories/acc_pejuang.mdl",
       "size": 22152,
       "sha256": "fe427d78845011b2789b5b9986df3d4a92f114146b8687cf45cf616e27c321b0",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_pejuang.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_pejuang.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_spider.mdl",
+      "path": "models/pb/accessories/acc_spider.mdl",
       "size": 41144,
       "sha256": "3266a2645a15a8f56bf1d24b981e710b62286cf8003fb69a568e0a79e613eb73",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_spider.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_spider.mdl"
     },
     {
-      "path": "models\\pb\\accessories\\acc_tiger.mdl",
+      "path": "models/pb/accessories/acc_tiger.mdl",
       "size": 54644,
       "sha256": "a6ca154e3e46613cd3ec6557b6e9497fad0a096773162eb362c0e966a6f79c8e",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\accessories\\acc_tiger.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/accessories/acc_tiger.mdl"
     },
     {
-      "path": "models\\pb\\weapons\\mars_saber\\v_mars_saber.mdl",
+      "path": "models/pb/weapons/ak_sopmod/AK_SOPMOD_Medical_Diff.png",
+      "size": 417179,
+      "sha256": "522109ceb14728fc2a05540eebe981a17d81024696dbb5a2a51e927362dc6fac",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/AK_SOPMOD_Medical_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/AK-47_SOPMOD_BR_Camo_Diff.png",
+      "size": 399345,
+      "sha256": "662f69b1b755c4ae8a6839d02fd88a1a7f7e84e0401cb0903de4ae366cf60107",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/AK-47_SOPMOD_BR_Camo_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/AK-47_SOPMOD_Sakura_Diff.png",
+      "size": 573950,
+      "sha256": "6473e3d1d6519f0c81e0235824768ef418040c310ed53b5cac58bfbe53ce42c1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/AK-47_SOPMOD_Sakura_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/APoint_dot_sight_Medical_Diff.png",
+      "size": 55351,
+      "sha256": "d8bcaebab50186f857c2c055ed3a3aa4d533d5a70b8c2759d8a4c3237348a358",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/APoint_dot_sight_Medical_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/p_ak_sopmod_brcamo.mdl",
+      "size": 243988,
+      "sha256": "3bd5cf3b3ddbed018b535029a7553127bacc3a6ae5cc5aec54d93cbdb9e73930",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/p_ak_sopmod_brcamo.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/p_ak_sopmod_kingcobra.mdl",
+      "size": 243988,
+      "sha256": "7315dfc5f90677b3edfccbd6cf53867b469555a74b2ade7985141a345c1ad74d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/p_ak_sopmod_kingcobra.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/p_ak_sopmod_medical.mdl",
+      "size": 243988,
+      "sha256": "2c8feba2b9afaa467b5bb6ce1369fdf9e19c5eece25b65d401d3621a898da423",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/p_ak_sopmod_medical.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/p_ak_sopmod_sakura.mdl",
+      "size": 243988,
+      "sha256": "c377b692b651152308de7f4e5ec9875d10192fd4bdc7db8c276ac2abf2d33b26",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/p_ak_sopmod_sakura.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/v_ak_sopmod.mdl",
+      "size": 315276,
+      "sha256": "198d4b2ebaca99ca2a228dafabd4f8ee4b9bcecca0ab694b041f28482316c5ef",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/v_ak_sopmod.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/w_ak_sopmod_brcamo.mdl",
+      "size": 241852,
+      "sha256": "ecbc20afd9bc1f9dc6a1b074a2034b268b02a5a8aaff01795289e055fa852b70",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/w_ak_sopmod_brcamo.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/w_ak_sopmod_kingcobra.mdl",
+      "size": 241852,
+      "sha256": "61c5c1a864b0a216ae3c25883434f09aa53f5d2e128c4c9864e0e376b2aab2ab",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/w_ak_sopmod_kingcobra.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/w_ak_sopmod_medical.mdl",
+      "size": 241852,
+      "sha256": "f69ea61cbe583333094fec7bfb7fd34165bd118929054d5e20481390fff34229",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/w_ak_sopmod_medical.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak_sopmod/w_ak_sopmod_sakura.mdl",
+      "size": 241852,
+      "sha256": "33eae498f9e95e07e49243d24b74c557b796f305651f7bef54ae7fec2970743e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak_sopmod/w_ak_sopmod_sakura.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak47/AK-47_Comic_Diff.png",
+      "size": 310746,
+      "sha256": "beb1ca51deef01961d851d01634aafb6b3eadac6163c3a0e376b4afc000fd5d8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak47/AK-47_Comic_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/ak47/p_ak47_comic.mdl",
+      "size": 54236,
+      "sha256": "62b2f2a38e6fb4076601dbbe99f8d412ac23da05ba3d067ce63714442d993987",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak47/p_ak47_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak47/v_ak47.mdl",
+      "size": 92488,
+      "sha256": "fb3a0492d5a8979a2c53b54e9a8cd07e1ee89796c2d1d346c9762451000e27c5",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak47/v_ak47.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ak47/w_ak47_comic.mdl",
+      "size": 52084,
+      "sha256": "f7ba36b92aeaaf133b6a69b96c1364afa536cb8e632442e1ee48989a0f379d76",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ak47/w_ak47_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/apc/APC9_Alien_Diff.png",
+      "size": 853744,
+      "sha256": "0f1edf265b6ec650fcfd6f261eba4a5b8117dd00af822445e0338e4036775e7f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/APC9_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/apc/APC9_Bolt_Diff.png",
+      "size": 926496,
+      "sha256": "75b2dd26336453ee4e29ca448a80df497b9f149bb69804baf79fc966f82ebd35",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/APC9_Bolt_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/apc/APC9_Gold_Diff.png",
+      "size": 231902,
+      "sha256": "ee76559473f441213385e1cf97273f0ba3e9ec1c33568bb53687e27df034942c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/APC9_Gold_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/apc/APC9_RedDot_Alien_Diff.png",
+      "size": 181544,
+      "sha256": "ae4311fbfedf480ec1af1ff8f3c9148e16d95c2bc411329c3fe452de138b33cb",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/APC9_RedDot_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/apc/APC9_RedDot_Bolt_Diff.png",
+      "size": 191288,
+      "sha256": "5058541aeb1caf2e9319f21a2f56ad0014e3989d09d433c0658941266d67b53d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/APC9_RedDot_Bolt_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/apc/APC9_Silencer_Alien_Diff.png",
+      "size": 106189,
+      "sha256": "19326264d63e313444ffa910c21e7fa513d74df3159eb7da768d71e0c0c31810",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/APC9_Silencer_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/apc/APC9_Silencer_Bolt_Diff.png",
+      "size": 72698,
+      "sha256": "c930828593387c9f94a9d7f415450368e883deab3b55bd20cca0c5212a248629",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/APC9_Silencer_Bolt_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/apc/p_apc_alien.mdl",
+      "size": 191144,
+      "sha256": "0fa3d95beeeeaabfeb7731757fd107520f40789164b2245323d9e3bbb4eb254f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/p_apc_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/apc/p_apc_bolt.mdl",
+      "size": 191144,
+      "sha256": "9cb7adef1a9ee053c27dc8a8f4c7fa121e08b33251ead2d675332c4cd8146c21",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/p_apc_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/apc/p_apc_gold.mdl",
+      "size": 191144,
+      "sha256": "4057f6f2acd5557d9bb958626d6d68f35a1b92f734bc5592d3a47873ba5b1e7b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/p_apc_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/apc/v_apc.mdl",
+      "size": 268388,
+      "sha256": "009c2581b5b2087fff9004470462c0e9da1a55fd0b41bae900e8bbf21a4b1ccc",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/v_apc.mdl"
+    },
+    {
+      "path": "models/pb/weapons/apc/w_apc_alien.mdl",
+      "size": 187664,
+      "sha256": "2134c96b638c18b4229c89410bc6e0d6fb3917b664c9f437990ceda766bf6dff",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/w_apc_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/apc/w_apc_bolt.mdl",
+      "size": 187664,
+      "sha256": "4aaa075a80198f892c0e4e3f5cb1e848c25fb0a113ddd9cf7f1c10720aa257cc",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/w_apc_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/apc/w_apc_gold.mdl",
+      "size": 187664,
+      "sha256": "5da6c308c8a2010ca9d45baeb2d76b975f0d027b442a854050086ef446473f45",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/apc/w_apc_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/AUG_A3_Alien_Diff.png",
+      "size": 173540,
+      "sha256": "9204280d63af299e5c30f262ca2b85e97f66b5f0874af252b3355ad967ff424c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/AUG_A3_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/AUG_A3_Aquarium_Diff.png",
+      "size": 304917,
+      "sha256": "ad9eb8081f7a8e56c1556205753adce06b8d0f2a358f973ad4d89ead479f43a0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/AUG_A3_Aquarium_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/AUG_A3_Beach_Diff.png",
+      "size": 313969,
+      "sha256": "3de9435f3e1dfe2b1c47cacb370f5fb906cbdf23ea6ad2d34cbc96b1c818463f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/AUG_A3_Beach_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/AUG_A3_Bolt_Diff.png",
+      "size": 206397,
+      "sha256": "bbf515ce783c2334b3bd2eec777e00ed01694268290894e37402dc1755c0198e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/AUG_A3_Bolt_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/AUG_A3_Comic_Diff.png",
+      "size": 281055,
+      "sha256": "bcb74cd455ee213d0b39d6071fd6c5db0fce2dc54d50f1db78f884d0b6b30d93",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/AUG_A3_Comic_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/AUG_A3_Midnight2_Diff.png",
+      "size": 205472,
+      "sha256": "999085e8552bd156348ff65918656baf95fe26a92f1c33e1309511525a4d9299",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/AUG_A3_Midnight2_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/AUG_A3_Sakura_Diff.png",
+      "size": 227750,
+      "sha256": "ae27306f338fcf56f3dd151388e1d4ab42ebcfc85bc985e5e303772012f425e8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/AUG_A3_Sakura_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/p_aug_a3_alien.mdl",
+      "size": 145268,
+      "sha256": "94684fea95ee48e78c83dffd8ca870a4d53d5ff2b4721c18428a3fd7b72b1f7c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/p_aug_a3_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/p_aug_a3_aquarium.mdl",
+      "size": 145268,
+      "sha256": "3ce37596cc3f2ffafdec9817a666fc756655984baac5d49eda3f91b54b1bf1a3",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/p_aug_a3_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/p_aug_a3_beach.mdl",
+      "size": 145268,
+      "sha256": "89c52da0e7f6c8143ae964534d63ca4b8c9c37d6334457909166d8546b9263e8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/p_aug_a3_beach.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/p_aug_a3_bolt.mdl",
+      "size": 145268,
+      "sha256": "f6d60c26841d0f16411c61c781d2d35c25ead97564283e1b05d7630bcea19836",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/p_aug_a3_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/p_aug_a3_comic.mdl",
+      "size": 145268,
+      "sha256": "84ca7b9d3d5997a823954a397a5eabbae1a88c870349ad95479176c342f3147b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/p_aug_a3_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/p_aug_a3_midnight2.mdl",
+      "size": 145268,
+      "sha256": "eddcc859ef4c4941a8bb2275caa1298c23beabdd0439bfb6a1796bce575f358f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/p_aug_a3_midnight2.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/p_aug_a3_sakura.mdl",
+      "size": 145268,
+      "sha256": "a4e6cc8a9b007e3be4434ea1b4fd01e5f5692272ab692a3ae20537fa57ebe0de",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/p_aug_a3_sakura.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/v_aug_a3.mdl",
+      "size": 221820,
+      "sha256": "b94954173420779b0a3e29b7e36ff49d62171abf87009019f4728e17956649c7",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/v_aug_a3.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/w_aug_a3_alien.mdl",
+      "size": 143084,
+      "sha256": "735fd51bf564552e187a7d4879e41cb1484446f9638e7e037d040eeafe557fa0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/w_aug_a3_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/w_aug_a3_aquarium.mdl",
+      "size": 143084,
+      "sha256": "1972b60dacdced64017857c42b935968eab55bc015f4a48aacc9f2c01063953b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/w_aug_a3_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/w_aug_a3_beach.mdl",
+      "size": 143084,
+      "sha256": "47e28b3fa781768262fa3df73aeddb34202dbf1c6725566f6acbf36cac29f4fb",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/w_aug_a3_beach.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/w_aug_a3_bolt.mdl",
+      "size": 143084,
+      "sha256": "08cb2260e5dc9479e3e3a41b60fca3adb16c1b75bbc33ae0d4de1fb021c940b0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/w_aug_a3_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/w_aug_a3_comic.mdl",
+      "size": 143084,
+      "sha256": "ae7c9036acb6621d8c7137e2023dcd6e0904aee72db982b251f3cdfda73b700b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/w_aug_a3_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/w_aug_a3_midnight2.mdl",
+      "size": 143084,
+      "sha256": "fca029e14534e1ffc32e290aee970bc1251b4bb6a152ad0febf6a04997dbcbfa",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/w_aug_a3_midnight2.mdl"
+    },
+    {
+      "path": "models/pb/weapons/aug_a3/w_aug_a3_sakura.mdl",
+      "size": 143084,
+      "sha256": "fa97c2b5e64aa4466ed65d968d3e7200505af3b16002aefe91c737b47a2ddfe4",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/aug_a3/w_aug_a3_sakura.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ballistic_shield/p_ballistic_shield.mdl",
+      "size": 85668,
+      "sha256": "040a9b04bae10bc39f926a11f667c4594b83624c92d1376d3a762755a26cfefa",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ballistic_shield/p_ballistic_shield.mdl"
+    },
+    {
+      "path": "models/pb/weapons/ballistic_shield/v_ballistic_shield.mdl",
+      "size": 114272,
+      "sha256": "b1f5f8087003ec2216ed4bf78ff1dd0b7102b8f596bfbd0b9c65845fdff60ec2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/ballistic_shield/v_ballistic_shield.mdl"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/Cheytac_M200_Alien_Diff.png",
+      "size": 903076,
+      "sha256": "fd29f03fddfccea00b86b76f7ce115f10cd8198ede27b44eab7228327f65a293",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/Cheytac_M200_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/Cheytac_M200_Obsidian_Diff.png",
+      "size": 1064691,
+      "sha256": "9fe19c21f12d5056f76dd634f0fd82e151484d74d99cb31c79f1c2479ae78977",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/Cheytac_M200_Obsidian_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/Cheytac_M200_Paladin_Diff.png",
+      "size": 972740,
+      "sha256": "90e55f9fe34dfdd4a094487dcd267e355cb9c103ef4a0174d25c207536265b63",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/Cheytac_M200_Paladin_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/p_cheytac_alien.mdl",
+      "size": 190156,
+      "sha256": "26e7358c2243a86196333eafe42b657b32839c9dc51dcd577e85c9079f9dbafb",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/p_cheytac_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/p_cheytac_obsidian.mdl",
+      "size": 190156,
+      "sha256": "b07d1342a25e1c8ecce1cbd4dfdda230cbefc73b8542dedd5c84cda6e85254b1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/p_cheytac_obsidian.mdl"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/p_cheytac_paladin.mdl",
+      "size": 190156,
+      "sha256": "6f940fa6afa89d850052e8cf4ae94e20e5dcfd0d92ebda345cabd4eef917d9ec",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/p_cheytac_paladin.mdl"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/PSG-1_Obsidian_Diff.png",
+      "size": 61800,
+      "sha256": "874097a95490468fbc16a893fc3fe9084adfd45d088ddb2c205ce98d9f71756c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/PSG-1_Obsidian_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/v_cheytac_m200.mdl",
+      "size": 247884,
+      "sha256": "f4bdd48a3f8bf296253406398092482c044e96ba6f3adbb6b0fa1372a147e4ed",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/v_cheytac_m200.mdl"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/w_cheytac_alien.mdl",
+      "size": 185844,
+      "sha256": "9a52fe334ad48c329163d6abb4c197d47df96f39065ee124a414e45766ae6a59",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/w_cheytac_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/w_cheytac_obsidian.mdl",
+      "size": 185844,
+      "sha256": "4defb83c172b701607b880fcc842a7d3022c47163a0f5e428f79739c21a2c066",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/w_cheytac_obsidian.mdl"
+    },
+    {
+      "path": "models/pb/weapons/cheytac_m200/w_cheytac_paladin.mdl",
+      "size": 185844,
+      "sha256": "2c203e2acabc65d12edbe66dc2c58501b258441755d6c49e88206e6c73150bb3",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/cheytac_m200/w_cheytac_paladin.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kar98k/Kar98k_Glass_Diff.png",
+      "size": 382823,
+      "sha256": "2c4779830b1fc4cfd0e1a58cb025acf54c76e3fc57103c29e565b1017cb58414",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kar98k/Kar98k_Glass_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kar98k/Kar98k_Gold_Diff.png",
+      "size": 448468,
+      "sha256": "3dbf665a3dcbbcdf22108eaadd82e4465eadac7a5b0c904aaf2263356ee0b7ae",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kar98k/Kar98k_Gold_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kar98k/p_kar98k_glass.mdl",
+      "size": 194108,
+      "sha256": "07e3f6cd9270aa2b1cf1b0ce461865ebe94af236ee91d35fe75b39dd2574e117",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kar98k/p_kar98k_glass.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kar98k/p_kar98k_gold.mdl",
+      "size": 194108,
+      "sha256": "b9ff37d72124e3e2f751418bfc36dc178fe2e853ae17db2673540f31885597f0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kar98k/p_kar98k_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kar98k/v_kar98k.mdl",
+      "size": 248244,
+      "sha256": "8b4056dab5e58c6815b6289ac98bf156405fa4b13dc593d37b4d69edfd4ff334",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kar98k/v_kar98k.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kar98k/w_kar98k_glass.mdl",
+      "size": 188912,
+      "sha256": "be7a3ac86957224331f792089e75bd968d70f403f8e98c7bbf81f5fb75936670",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kar98k/w_kar98k_glass.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kar98k/w_kar98k_gold.mdl",
+      "size": 188912,
+      "sha256": "25d98f110d44bcdeb135a3f0c0d507ee28eb6a29308b75b19881e377ed74b23c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kar98k/w_kar98k_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kar98k/Zf39_Glass_Diff.png",
+      "size": 169806,
+      "sha256": "402bdde298489416e7ea38542ab558c7a784ded39a2c47c268385f6138df8385",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kar98k/Zf39_Glass_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kar98k/Zf39_Gold_Diff.png",
+      "size": 232008,
+      "sha256": "1209ed224f0cd7a5e196e5710aabcc58098d57e5d8db8138b36b21ebaac3914e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kar98k/Zf39_Gold_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/karambit/Karambit_DarkCrystal_Diff.png",
+      "size": 99250,
+      "sha256": "caea785e65088c8ec0487c20601d09bb75baff2a9bc532cfabb15d05351703b2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/Karambit_DarkCrystal_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/karambit/Karambit_Glass_Diff.png",
+      "size": 86695,
+      "sha256": "51a9b2ce3e45f1bef812ce4a8a62a9cedd96037e303f90a697152600178d58b1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/Karambit_Glass_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/karambit/Karambit_Graffiti_Diff.png",
+      "size": 381576,
+      "sha256": "82d600ef218f93f548cc071f4a427349b147339738087e6f4c14acd736746ad8",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/Karambit_Graffiti_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/karambit/p_karambit_darkcrystal.mdl",
+      "size": 72916,
+      "sha256": "f9ea58663acab438c437fa2d48b41e247f464d21e0df0abebe91832b2da457f2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/p_karambit_darkcrystal.mdl"
+    },
+    {
+      "path": "models/pb/weapons/karambit/p_karambit_glass.mdl",
+      "size": 72916,
+      "sha256": "d2ec60b133b87596e9a39cb1a5bbe62f6eb85461ac2161f69578124a164c8593",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/p_karambit_glass.mdl"
+    },
+    {
+      "path": "models/pb/weapons/karambit/p_karambit_graffiti.mdl",
+      "size": 72916,
+      "sha256": "64c905613f35822fc98cbd44d7fa164d422ef458b363cdc0576f471eb01b3ac3",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/p_karambit_graffiti.mdl"
+    },
+    {
+      "path": "models/pb/weapons/karambit/v_karambit.mdl",
+      "size": 147364,
+      "sha256": "9b5d85328fb43edee9addb374fc17a4ee1bc1664246e2feaf31126d68dfa1818",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/v_karambit.mdl"
+    },
+    {
+      "path": "models/pb/weapons/karambit/w_karambit_darkcrystal.mdl",
+      "size": 72400,
+      "sha256": "c58868389459dc4c3582b2199fb2796bc56a96de8bd197b101d52a2c64fc7b50",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/w_karambit_darkcrystal.mdl"
+    },
+    {
+      "path": "models/pb/weapons/karambit/w_karambit_glass.mdl",
+      "size": 72400,
+      "sha256": "b287006ddd2cb727ee39942cc372e57b86c41bfa0747b09cfdff41ecaafdff53",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/w_karambit_glass.mdl"
+    },
+    {
+      "path": "models/pb/weapons/karambit/w_karambit_graffiti.mdl",
+      "size": 72400,
+      "sha256": "f1f08b8d532e16741d319d15fd9a6b31116560ce64b983f1bb206c67e3c5f607",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/karambit/w_karambit_graffiti.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/KrissSuperV_Aquarium_Diff.png",
+      "size": 334256,
+      "sha256": "38ea74fda01b34e5e949fc8ade61f5b2a1d8f0418e70291cc2ad8d7e8f5f8356",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/KrissSuperV_Aquarium_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/KrissSuperV_Arcade_diff.png",
+      "size": 242548,
+      "sha256": "689f900132da4dde8435b4b2ad1d364fe48932bd74579d49b88b288e2aa15bb7",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/KrissSuperV_Arcade_diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/KrissSuperV_Barong_Diff.png",
+      "size": 257627,
+      "sha256": "c7ee168c93dd09d5dbbca4eeb137ebf2139f9119e1c05185667dd9b6913c347b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/KrissSuperV_Barong_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/KrissSuperV_Bolt_Diff.png",
+      "size": 206083,
+      "sha256": "1a67eb63f809c3f8faa84d5a15c867e40ac5cb37ece41fbaff726e0a5d644093",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/KrissSuperV_Bolt_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/KrissSuperV_Comic_Diff.png",
+      "size": 247280,
+      "sha256": "6426afd3d8e8b38a443e3c01c07bb705203879b45e0736db0e1148a853cd9d18",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/KrissSuperV_Comic_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/p_kriss_sv_aquarium.mdl",
+      "size": 167368,
+      "sha256": "bc8732d8bb2fe786a8193adc9f2bdf9f2df2b7340957c222f9a931932353444d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/p_kriss_sv_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/p_kriss_sv_arcade.mdl",
+      "size": 167368,
+      "sha256": "cb53d75033c2510a9c61ddf086dd9c2f2d6a1b3bcb5ee9f00e142f62238d06f0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/p_kriss_sv_arcade.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/p_kriss_sv_barong.mdl",
+      "size": 167368,
+      "sha256": "d0f1dd67b11b3d39d32733c4981d0d0e18d4e074a4fff73cfb295d134fb57062",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/p_kriss_sv_barong.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/p_kriss_sv_bolt.mdl",
+      "size": 167368,
+      "sha256": "6286bb6ce44373b4180755747919f73f421738c1329f746d890dbae5a70f5c74",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/p_kriss_sv_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/p_kriss_sv_comic.mdl",
+      "size": 167368,
+      "sha256": "4f7c377f4eeaeffd7be9d276427ae8395fe2339bf7b914ccd3211a09faa6efcc",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/p_kriss_sv_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/v_kriss_sv.mdl",
+      "size": 240792,
+      "sha256": "4c33036daeeb1e345667063f0d37cbd00b4af37c704554453ed0a612623cde92",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/v_kriss_sv.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/w_kriss_sv_aquarium.mdl",
+      "size": 163384,
+      "sha256": "d1fa36ec5d9e8f9cf83a2ac74a966b42e5df82e0becfb91b45748cb37936deaf",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/w_kriss_sv_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/w_kriss_sv_arcade.mdl",
+      "size": 163384,
+      "sha256": "34d1aae2747bc71324bcb282df44ff3e43bd90beb75bb8528fadbc9cdd5ff26b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/w_kriss_sv_arcade.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/w_kriss_sv_barong.mdl",
+      "size": 163384,
+      "sha256": "851d12e9209060520b9ebc559dc22dbca9a77ea70f34b70b80e7c5b4acac7939",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/w_kriss_sv_barong.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/w_kriss_sv_bolt.mdl",
+      "size": 163384,
+      "sha256": "8ea9af9415dadf09524c6f7abd9d9d75a678d64825c02932d1ff01b4bfb0dcd2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/w_kriss_sv_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv/w_kriss_sv_comic.mdl",
+      "size": 163384,
+      "sha256": "1cf93a0359991a8aadfb226f56621f2c2b8732c849f6023a07a59ebf1659909d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv/w_kriss_sv_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/KrissSuperV_Aquarium_Diff.png",
+      "size": 334256,
+      "sha256": "38ea74fda01b34e5e949fc8ade61f5b2a1d8f0418e70291cc2ad8d7e8f5f8356",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/KrissSuperV_Aquarium_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/KrissSuperV_Arcade_diff.png",
+      "size": 242548,
+      "sha256": "689f900132da4dde8435b4b2ad1d364fe48932bd74579d49b88b288e2aa15bb7",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/KrissSuperV_Arcade_diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/KrissSuperV_Barong_Diff.png",
+      "size": 257627,
+      "sha256": "c7ee168c93dd09d5dbbca4eeb137ebf2139f9119e1c05185667dd9b6913c347b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/KrissSuperV_Barong_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/KrissSuperV_Bolt_Diff.png",
+      "size": 206083,
+      "sha256": "1a67eb63f809c3f8faa84d5a15c867e40ac5cb37ece41fbaff726e0a5d644093",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/KrissSuperV_Bolt_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/KrissSuperV_Comic_Diff.png",
+      "size": 247280,
+      "sha256": "6426afd3d8e8b38a443e3c01c07bb705203879b45e0736db0e1148a853cd9d18",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/KrissSuperV_Comic_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_aquarium.mdl",
+      "size": 334724,
+      "sha256": "faf67b442d5c90d02afb60e9dc771240fc837227bab755ebe3f4fae13b2e7365",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_arcade.mdl",
+      "size": 334724,
+      "sha256": "7cf52d44fdb0bcb3fa6e1bdc9274331319a1e3cca6dc6e0bc755489b979c3036",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_arcade.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_barong.mdl",
+      "size": 334724,
+      "sha256": "217371936c56962a9648bf4c64f5a5896b74e08425e249521f6f330c66181ccd",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_barong.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_bolt.mdl",
+      "size": 334724,
+      "sha256": "4bbc800a309721145b7d873910bf9268f8684a373639751127563c6c0064541e",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_comic.mdl",
+      "size": 334724,
+      "sha256": "e6383613b0f8f1e25a41314291baea60dc644479252649e98238ae1e7f4fd817",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/p_kriss_sv_dual_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/v_kriss_sv_dual.mdl",
+      "size": 434644,
+      "sha256": "3d69ca6ebef4888d68ce708a42cf1a3c26cd9be3c5237f1f1f72c98e14808bb9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/v_kriss_sv_dual.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_aquarium.mdl",
+      "size": 242980,
+      "sha256": "7039f7de350970c6c023041e1fd97404da042a34381dd62cd422c6d8599bdce0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_arcade.mdl",
+      "size": 242980,
+      "sha256": "3e78c7620efd5ff6827f20ae4388cc210c01dec833c32ffb5ae58b67dde77918",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_arcade.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_barong.mdl",
+      "size": 242980,
+      "sha256": "fe4ffcf97ec6c7e5c84647b8885b17246bc42a3aaa7bd5767b321e3178f5264f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_barong.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_bolt.mdl",
+      "size": 242980,
+      "sha256": "7237d271b9d13041d8d43519620b78852f187da865e0721be4014123ecfe764c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_comic.mdl",
+      "size": 242980,
+      "sha256": "7fe17b46eaa21f886cf50c3443b2559028405a5b8bb693bb3d91101fe350cb82",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/kriss_sv_dual/w_kriss_sv_dual_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/m1887/M1887_Beach_Diff.png",
+      "size": 356185,
+      "sha256": "c854cc2713cb900ba233b83dbe0df74a9f3a754ceaa716ec23cf284535e6df75",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/M1887_Beach_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/m1887/M1887_Beast_Diff.png",
+      "size": 244959,
+      "sha256": "8e74756c9ff5114f47536f8ec5f64b141c47b1d149586febb29be892676148b2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/M1887_Beast_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/m1887/M1887_Comic_Diff.png",
+      "size": 311488,
+      "sha256": "47ca640d710da75ea73953f5b070b0f56d30c82713c55f0d908418ab65a10346",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/M1887_Comic_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/m1887/p_m1887_beach.mdl",
+      "size": 65296,
+      "sha256": "54c0412b127a993e8e28a772e292f90aae69ac9f97c00a09a686c3b73e90b6d6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/p_m1887_beach.mdl"
+    },
+    {
+      "path": "models/pb/weapons/m1887/p_m1887_beast.mdl",
+      "size": 65296,
+      "sha256": "c71f4587985f75236d3a50f89f5f93ea59b79cdd05b0515381da81be5d47a363",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/p_m1887_beast.mdl"
+    },
+    {
+      "path": "models/pb/weapons/m1887/p_m1887_comic.mdl",
+      "size": 65296,
+      "sha256": "53abd288b3b58be02d1c0556d61ff1a4baaa4aa698014c2d8137943450ef3eb1",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/p_m1887_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/m1887/v_m1887.mdl",
+      "size": 137020,
+      "sha256": "e80fdbc0c274130f729ce3990184eb71e9d3babeb0fbca626eae21d604f3f625",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/v_m1887.mdl"
+    },
+    {
+      "path": "models/pb/weapons/m1887/w_m1887_beach.mdl",
+      "size": 62024,
+      "sha256": "77af5452d92c9a812e85e2dcada3ff1240c982fdb2ced0b3976f0e1b91ee5117",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/w_m1887_beach.mdl"
+    },
+    {
+      "path": "models/pb/weapons/m1887/w_m1887_beast.mdl",
+      "size": 62024,
+      "sha256": "f12131f4117a03e52443d011d13087134354a150b0a32302ffca62fdce0358c2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/w_m1887_beast.mdl"
+    },
+    {
+      "path": "models/pb/weapons/m1887/w_m1887_comic.mdl",
+      "size": 62024,
+      "sha256": "ba21e470b2088b733c70d8766b74ffa76aeac3ddec993b04763b5688671f0214",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/m1887/w_m1887_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/mars_saber/v_mars_saber.mdl",
       "size": 124284,
       "sha256": "09d840890e2db5d23e0b3bb3a4fcda55826ca3d835f5fadaffb2063a01cc05ed",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\weapons\\mars_saber\\v_mars_saber.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/mars_saber/v_mars_saber.mdl"
     },
     {
-      "path": "models\\pb\\weapons\\saber\\v_saber.mdl",
+      "path": "models/pb/weapons/oa93/OA-93_Aquarium_Diff.png",
+      "size": 364761,
+      "sha256": "0353579cc4b278b2832bbba0e4d6b107469cc3315b05c80f95b4a7b6f455a3ca",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/OA-93_Aquarium_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/oa93/OA-93_Beyond_Diff.png",
+      "size": 204021,
+      "sha256": "5d2cfecbeffef3316243a9232a0709b77bd021d9c46ea4f1bb78ab9304f9337a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/OA-93_Beyond_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/oa93/OA-93_Gold_Diff.png",
+      "size": 742589,
+      "sha256": "d363424ec8eb6f144774f1b0880bef0fc7d1e217aaf9619af9a6bb8657406e7f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/OA-93_Gold_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/oa93/p_oa93_aquarium.mdl",
+      "size": 133932,
+      "sha256": "e10e9b769194d76a7663cec2ba7a1801a24a3e1d7e7f14694d386a38662dfc27",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/p_oa93_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93/p_oa93_beyond.mdl",
+      "size": 133932,
+      "sha256": "e91349aaa4917e24148206136d8f52e634d46ecbd651f3b98c4949bfdb8cdcae",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/p_oa93_beyond.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93/p_oa93_gold.mdl",
+      "size": 133932,
+      "sha256": "294f02fc596dbf161b7c70dc7dc44f31462fed9519301322fa74c3b609185a20",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/p_oa93_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93/v_oa93.mdl",
+      "size": 179956,
+      "sha256": "e4d482f59c1536e731d524ecc735186bce4968201c593b52a00af97d7b376d9f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/v_oa93.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93/w_oa93_aquarium.mdl",
+      "size": 129868,
+      "sha256": "5da8d05e1313473e807f9feab709e9885b9c59ab3c59f43eefa116219ff2f82a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/w_oa93_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93/w_oa93_beyond.mdl",
+      "size": 129868,
+      "sha256": "3b7de00c7f00440bfd21d32d57ca24f3b2f6bb413ad61771e26b894c35490128",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/w_oa93_beyond.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93/w_oa93_gold.mdl",
+      "size": 129868,
+      "sha256": "2b5817a592c6e79e59ebe108e509168f2aaa03f35a1b838e8c06f22ebc786ae0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93/w_oa93_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/OA-93_Aquarium_Diff.png",
+      "size": 364761,
+      "sha256": "0353579cc4b278b2832bbba0e4d6b107469cc3315b05c80f95b4a7b6f455a3ca",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/OA-93_Aquarium_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/OA-93_Beyond_Diff.png",
+      "size": 204021,
+      "sha256": "5d2cfecbeffef3316243a9232a0709b77bd021d9c46ea4f1bb78ab9304f9337a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/OA-93_Beyond_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/OA-93_Gold_Diff.png",
+      "size": 742589,
+      "sha256": "d363424ec8eb6f144774f1b0880bef0fc7d1e217aaf9619af9a6bb8657406e7f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/OA-93_Gold_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/p_oa93_dual_aquarium.mdl",
+      "size": 264160,
+      "sha256": "535d961cbeddcebaea5d7b9e721d3b64d0d85d0660171bd9e3e2eece8420c099",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/p_oa93_dual_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/p_oa93_dual_beyond.mdl",
+      "size": 264160,
+      "sha256": "cc4c999a5c83284f6e282a7c6a23152b98094d6de70be1b04c5287799be18e83",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/p_oa93_dual_beyond.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/p_oa93_dual_gold.mdl",
+      "size": 264160,
+      "sha256": "735ef80acc76318753dd29a5b22d8bf9976eea3fedfdeb13a306571e5252d68f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/p_oa93_dual_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/v_oa93_dual.mdl",
+      "size": 309876,
+      "sha256": "cf7de3848ec5ebce1975c02e1358e6b703bf4354d97257410f4819f32aaa0582",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/v_oa93_dual.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/w_oa93_dual_aquarium.mdl",
+      "size": 191764,
+      "sha256": "2761d142af3f9fde00dcd29d51537c1f55793a9f950ae02d2339c5c1117d60fe",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/w_oa93_dual_aquarium.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/w_oa93_dual_beyond.mdl",
+      "size": 191764,
+      "sha256": "231802b1ca680d2a7c2544fb5e7e50aa84653792cac8bcfcb383000b8f09c097",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/w_oa93_dual_beyond.mdl"
+    },
+    {
+      "path": "models/pb/weapons/oa93_dual/w_oa93_dual_gold.mdl",
+      "size": 191764,
+      "sha256": "d7d56e1f1a12b8d8f6528931d13ffb3b74c40b29eecaa6ab568c8539644067f5",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/oa93_dual/w_oa93_dual_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/p90_ext/p_p90_acrylic.mdl",
+      "size": 161584,
+      "sha256": "c1338f70b4174d47caecb8dbeee55adb2b01576f21f60f00dd8fa004d0f97931",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/p90_ext/p_p90_acrylic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/p90_ext/p_p90_alien.mdl",
+      "size": 161584,
+      "sha256": "6db3b8952c28aae7dd24e2d7e7c6566a6dc2412ff2c0a7b6b47dcb0c38303202",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/p90_ext/p_p90_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/p90_ext/P90_Ext_Acrylic_Diff.png",
+      "size": 231090,
+      "sha256": "7febc43acc8336aaf7aee91be121fd78c2d8eb45efd698eeb45a628d0f5883bf",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/p90_ext/P90_Ext_Acrylic_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/p90_ext/P90EXT_Alien_Diff.png",
+      "size": 192068,
+      "sha256": "694877f02d8c0f8c09df47690db5782804c2811ae18496be94973cc4386396cf",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/p90_ext/P90EXT_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/p90_ext/P90MC_Acrylic_US_Diff.png",
+      "size": 354224,
+      "sha256": "19d554853bba8d11260fd573e1ac0953647ff50d0a166809fab7f34b3bfc3872",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/p90_ext/P90MC_Acrylic_US_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/p90_ext/P90MC_Alien_Diff.png",
+      "size": 424105,
+      "sha256": "f16bf70ca183060d5c615e563cf63c957034983d3956b41d97cfa42154dbd715",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/p90_ext/P90MC_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/p90_ext/v_p90_ext.mdl",
+      "size": 201384,
+      "sha256": "d147a265e3435900830f051763f4949c88749181316b9db4cff69f05280348f2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/p90_ext/v_p90_ext.mdl"
+    },
+    {
+      "path": "models/pb/weapons/p90_ext/w_p90_acrylic.mdl",
+      "size": 158900,
+      "sha256": "15c848c3856596ff99c855035bcc57b4432900e96a9aec1d37bd1fdde29bd466",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/p90_ext/w_p90_acrylic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/p90_ext/w_p90_alien.mdl",
+      "size": 158900,
+      "sha256": "57ee28b95fcd02cf9726403ab8e2b2b403e6da3d676e1ba40fe0c1178902380a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/p90_ext/w_p90_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/saber/v_saber.mdl",
       "size": 155096,
       "sha256": "048dd0b56ccd184101d2453778429f7f10efe3553826e0a51318d77475c35aaa",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\pb\\weapons\\saber\\v_saber.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/saber/v_saber.mdl"
     },
     {
-      "path": "models\\ui\\pbic_bottom_lit.png",
+      "path": "models/pb/weapons/sc2010/APoint_dot_sight_Gold_Diff.png",
+      "size": 51773,
+      "sha256": "550a3175299dc699e969b0aeb57e56276067318053a66120a8b72ade7d9ddcc5",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/APoint_dot_sight_Gold_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/p_sc2010_bloodmoon.mdl",
+      "size": 266056,
+      "sha256": "9f13eb5ebc1f3e130db56277240b31a17d5814892bb74981e8f668904d35961f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/p_sc2010_bloodmoon.mdl"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/p_sc2010_bolt.mdl",
+      "size": 266056,
+      "sha256": "ab9724a5971eadf8a182b3a14348cb33c62e21c0c13ab5e6a07269c757889c9b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/p_sc2010_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/p_sc2010_gold.mdl",
+      "size": 266056,
+      "sha256": "468527f71b613de5de6c55a6e3467810ab274c22c0d908ca8c7e7f1612052d72",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/p_sc2010_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/SC-2010_BloodMoon_Diff.png",
+      "size": 550522,
+      "sha256": "99210f7d2fed63f0d2e8285e3e597ace1f5bb61b4c0d58ac7b9835ee77f6a01b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/SC-2010_BloodMoon_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/SC-2010_Bolt_Diff.png",
+      "size": 494442,
+      "sha256": "5f1fae4178a836763dac7ed1e77e1d88f582fd91df6025c938289b0067065789",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/SC-2010_Bolt_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/SC-2010_Gold_Diff.png",
+      "size": 489840,
+      "sha256": "02c13b094b1e6dd2189c26e854653a5a5de36f8193f3c005abb49165f3022778",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/SC-2010_Gold_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/v_sc2010.mdl",
+      "size": 337996,
+      "sha256": "7d48b10a153b2e699c42e16922c0ae7c379d8f7755ca3e2b66a9f0d116ffb3da",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/v_sc2010.mdl"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/w_sc2010_bloodmoon.mdl",
+      "size": 263384,
+      "sha256": "b7f23d3a2d838ba270797a9d44edb59a8dbc6c67181f0682296c71179dbe4592",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/w_sc2010_bloodmoon.mdl"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/w_sc2010_bolt.mdl",
+      "size": 263384,
+      "sha256": "174047bded60a09fd07d088b6a6b7805888f9b1457092665fe70ca258edb29ba",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/w_sc2010_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/sc2010/w_sc2010_gold.mdl",
+      "size": 263384,
+      "sha256": "9bcd9b07d2e20f7b2bd5971184d760aa21a9f87d92ed37554763168216d935dc",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/sc2010/w_sc2010_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77/p_t77_alien.mdl",
+      "size": 133384,
+      "sha256": "09d5f991b3e1f1243deea999b2d39b9b2927fdeb438cd964fff1a8c7c5305e4f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/p_t77_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77/p_t77_comic.mdl",
+      "size": 133384,
+      "sha256": "04557a815dcea26fc4b1b388dfb88006deb7586f0303731bcac078e3caeb4dc9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/p_t77_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77/p_t77_gold.mdl",
+      "size": 133384,
+      "sha256": "f74c14db0277a6ccd3c212ab719116aa1b6d2b96e9cd4347ad85f4080b3efdcc",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/p_t77_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77/p_t77_squid.mdl",
+      "size": 133384,
+      "sha256": "d72fbf640e2f1bd126253735d9bd6c47480dda45b1a31a72b82ea3a132356ae4",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/p_t77_squid.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77/T77_Alien_Diff.png",
+      "size": 775121,
+      "sha256": "1ec13f3bd67edb4179b7c84b96032e3f983aff8b09c0f5c623f979e0cb53e606",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/T77_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/t77/T77_Comic_Diff.png",
+      "size": 1057812,
+      "sha256": "3be1cd5c27d1997fcec3a4ccf3e90a34b75deaccadda2a6f37450d13f6fa9121",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/T77_Comic_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/t77/T77_Gold_Diff.png",
+      "size": 168650,
+      "sha256": "56de5aea48fe1fd2f50b3396c6eef7235aa85657c6743e00c92dc2065c0f717c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/T77_Gold_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/t77/T77_Squid_Game_2024_Diff.png",
+      "size": 743461,
+      "sha256": "fd88b7f168b24ecbe4124ff495263b274610f90dd45087467e22fb6236d1452a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/T77_Squid_Game_2024_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/t77/v_t77.mdl",
+      "size": 213172,
+      "sha256": "6f14ea97e6574856173104760df26df068349283feecc068561d009355599e9d",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/v_t77.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77/w_t77_alien.mdl",
+      "size": 128664,
+      "sha256": "0b4a458aa3224c465fb2fb248a5b21ce6c0de65c9efd15e36390c21e37eddac5",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/w_t77_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77/w_t77_comic.mdl",
+      "size": 128664,
+      "sha256": "9fad80a499cddb59679db142009820b8a86b3cbfb1d74765396331dfa17e90f6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/w_t77_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77/w_t77_gold.mdl",
+      "size": 128664,
+      "sha256": "dfc17b6f2d05f8cb0a94d8e107c174bcfa4a079a2b197163113368c8a7bdba5f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/w_t77_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77/w_t77_squid.mdl",
+      "size": 128664,
+      "sha256": "9de041570c97d3dc83ebed94dce05aa1bfe5bdad9fc3b8f0bf9dcea0c2039d0f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77/w_t77_squid.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/p_t77_dual_alien.mdl",
+      "size": 264936,
+      "sha256": "5ae128b5c328b744ae037510e87e3ca5dec4d1640af8bf10c301f7eaf0f5f5df",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/p_t77_dual_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/p_t77_dual_comic.mdl",
+      "size": 264936,
+      "sha256": "980237f0b2fee64451bb9de00b71ac2923cfa8d364ece87f83e3abd7596fa5d5",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/p_t77_dual_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/p_t77_dual_gold.mdl",
+      "size": 264936,
+      "sha256": "92329d2c20b872bf1aab68cd2231216c8a1ca80cf1e54dbe795cf832516c4429",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/p_t77_dual_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/p_t77_dual_squid.mdl",
+      "size": 264936,
+      "sha256": "27aeb89a9a64cda4f417e905321ddb72783d763ccd1ce7e6d23dc323748559da",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/p_t77_dual_squid.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/T77_Alien_Diff.png",
+      "size": 775121,
+      "sha256": "1ec13f3bd67edb4179b7c84b96032e3f983aff8b09c0f5c623f979e0cb53e606",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/T77_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/T77_Comic_Diff.png",
+      "size": 1057812,
+      "sha256": "3be1cd5c27d1997fcec3a4ccf3e90a34b75deaccadda2a6f37450d13f6fa9121",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/T77_Comic_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/T77_Gold_Diff.png",
+      "size": 168650,
+      "sha256": "56de5aea48fe1fd2f50b3396c6eef7235aa85657c6743e00c92dc2065c0f717c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/T77_Gold_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/T77_Squid_Game_2024_Diff.png",
+      "size": 743461,
+      "sha256": "fd88b7f168b24ecbe4124ff495263b274610f90dd45087467e22fb6236d1452a",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/T77_Squid_Game_2024_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/v_t77_2.mdl",
+      "size": 345836,
+      "sha256": "b03ae72455df4964876020ca854be8ceba25c69a77282fb0c517d7913f93397b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/v_t77_2.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/w_t77_dual_alien.mdl",
+      "size": 183340,
+      "sha256": "9a6565dd33e7ed6914c6fa1e9bdb03e47767c154430e447cb66e480d25c10183",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/w_t77_dual_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/w_t77_dual_comic.mdl",
+      "size": 183340,
+      "sha256": "b9c07e37f9f18ea05fc1bf62d19fbdf627a2ba8e1b147e23a86d6667e15a7115",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/w_t77_dual_comic.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/w_t77_dual_gold.mdl",
+      "size": 183340,
+      "sha256": "aa0454fbdd8293b07411276fb78dd92c25c57c208aa58899020d400b22afd3f6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/w_t77_dual_gold.mdl"
+    },
+    {
+      "path": "models/pb/weapons/t77_2/w_t77_dual_squid.mdl",
+      "size": 183340,
+      "sha256": "00947f32625c23c373e41666f60ec19be95c6539620a3301e0f269793279d02f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/t77_2/w_t77_dual_squid.mdl"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/p_tactilite_bluediamond.mdl",
+      "size": 278168,
+      "sha256": "272efb5abbd34b5bfb2de077634fd0182414eeda30fc468833e24a4e1b486bcb",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/p_tactilite_bluediamond.mdl"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/p_tactilite_bolt.mdl",
+      "size": 278168,
+      "sha256": "e8114c153222f4909c2796c8353a5fa7f6e68e354d4407b835cf63145f552ff2",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/p_tactilite_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/p_tactilite_graffiti.mdl",
+      "size": 278168,
+      "sha256": "c69462a149b6c0bb3bccf2bf65d2e1217b079bd6340e42868351905464f47fc0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/p_tactilite_graffiti.mdl"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/Taclite-T2_Bolt_Diff.png",
+      "size": 838454,
+      "sha256": "c4534d7e3b33778c6b3cd5a9ddfc47552acf5e8c17c9030a1944c53803caaab3",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/Taclite-T2_Bolt_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/Tactilite-T2_BlueDiamond_Diff.png",
+      "size": 1090292,
+      "sha256": "c956e4d6cac29d732d4756feadfef1a6e27c91ab870d031313336137ca65c18c",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/Tactilite-T2_BlueDiamond_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/Tactilite-T2_Graffiti_Diff.png",
+      "size": 1023807,
+      "sha256": "ba05c34c8ee5e22e98c8172c3db4b8179a7bd08127b872a081084828e1bb2dff",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/Tactilite-T2_Graffiti_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/v_tactilite_t2.mdl",
+      "size": 341072,
+      "sha256": "a2ba5d627b31df87556f6eb2b265fbbe56d2274cefed5154a787019faa987899",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/v_tactilite_t2.mdl"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/w_tactilite_bluediamond.mdl",
+      "size": 275296,
+      "sha256": "819b76d5db44d04ff7d48ded246775edadeb7940cbe7bb00991f7da7c85f05d9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/w_tactilite_bluediamond.mdl"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/w_tactilite_bolt.mdl",
+      "size": 275296,
+      "sha256": "d4f3939ff1f91422b3322e08a8d583fe64bc78f183d3f6c1d98f180b907979ad",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/w_tactilite_bolt.mdl"
+    },
+    {
+      "path": "models/pb/weapons/tactilite_t2/w_tactilite_graffiti.mdl",
+      "size": 275296,
+      "sha256": "32421979a6c91aaaa317cfd09436a9e0baa3f394aacccb9d81de162abdd4295f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/tactilite_t2/w_tactilite_graffiti.mdl"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/p_zombie_s_alien.mdl",
+      "size": 123556,
+      "sha256": "d22e5e56750ac89d1055808abdd5f1a894d7c6fb5df6cd68f57115e962fd3ae6",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/p_zombie_s_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/p_zombie_s_bloodmoon.mdl",
+      "size": 123556,
+      "sha256": "c1d0194dd70a98703383e66001c10af42cd8e4e9bc4b61d7e416242f73ffe119",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/p_zombie_s_bloodmoon.mdl"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/p_zombie_s_inferno.mdl",
+      "size": 123556,
+      "sha256": "836ff3e512249bfa8ca928bfe6de86a3186ac41ad66e5b966b2e88ed3db933f0",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/p_zombie_s_inferno.mdl"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/v_zombie_s.mdl",
+      "size": 198056,
+      "sha256": "b3ba1e2ec21cadec7156d5d78c9d2bb30210dacc3267059da5a200c2eea54bfe",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/v_zombie_s.mdl"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/w_zombie_s_alien.mdl",
+      "size": 120116,
+      "sha256": "3ee93b9dc16661f2fb290c32e4c32cb3fc5bcbe6af6109619114ff8309d2ad30",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/w_zombie_s_alien.mdl"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/w_zombie_s_bloodmoon.mdl",
+      "size": 120116,
+      "sha256": "28091a65263bbea6eef12b42e1243b93cd4db832aa3a188fedff517b41c258ba",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/w_zombie_s_bloodmoon.mdl"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/w_zombie_s_inferno.mdl",
+      "size": 120116,
+      "sha256": "92177b0bc4410f97d25b6fc005b86307ae3a5c1b6289cd6b738f2727bf008036",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/w_zombie_s_inferno.mdl"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/Zombie_Slayer_Alien_Diff.png",
+      "size": 456824,
+      "sha256": "4994a113f3da8f6f3bd84a1eb5b924ed326bdaa7bc3da21e277aa1da54a634b7",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/Zombie_Slayer_Alien_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/Zombie_Slayer_BloodMoon_Diff.png",
+      "size": 529818,
+      "sha256": "7891a3bd281bbd110dfbf2fba86df0a2084935e79bc8c47f302ab13fd94eefbc",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/Zombie_Slayer_BloodMoon_Diff.png"
+    },
+    {
+      "path": "models/pb/weapons/zombie_s/Zombie_Slayer_Inferno_Diff.png",
+      "size": 372429,
+      "sha256": "717622f7aef25715bf0909d64b04f90a6be288b30afd5e1159980d53458f6f8f",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/pb/weapons/zombie_s/Zombie_Slayer_Inferno_Diff.png"
+    },
+    {
+      "path": "models/ui/pbic_bottom_lit.png",
       "size": 78643,
       "sha256": "8fd444f8e5b17370e8e47621955cc77a6a1471b27d56e621f354a38072a6397c",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_bottom_lit.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_bottom_lit.png"
     },
     {
-      "path": "models\\ui\\pbic_decal_264.png",
+      "path": "models/ui/pbic_decal_264.png",
       "size": 75768,
       "sha256": "c2799abcb9ceb66dc0f97bc0a23cce2b6054f0c5c56c292df1aa5cc5bc218570",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_decal_264.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_decal_264.png"
     },
     {
-      "path": "models\\ui\\pbic_decal_279.png",
+      "path": "models/ui/pbic_decal_279.png",
       "size": 156269,
       "sha256": "f7bb0888369132cf18d701d256fefc9da493f673bffc6731164a467bf0006acd",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_decal_279.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_decal_279.png"
     },
     {
-      "path": "models\\ui\\pbic_glass_floor.png",
+      "path": "models/ui/pbic_glass_floor.png",
       "size": 281384,
       "sha256": "86c7c2180ebc9525180dde865d550f3e337c45a1a9a3fa117dacd5f0ca27a4d9",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glass_floor.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glass_floor.png"
     },
     {
-      "path": "models\\ui\\pbic_glow_237.png",
+      "path": "models/ui/pbic_glow_237.png",
       "size": 3164,
       "sha256": "1ff483019bd9e995d0a83048beab4b74d5bd0296e5f11c428ca4b01a82f186da",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_237.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_237.png"
     },
     {
-      "path": "models\\ui\\pbic_glow_251.png",
+      "path": "models/ui/pbic_glow_251.png",
       "size": 2520,
       "sha256": "e02db43093a40532a3b79f1a7be477bdc37a4d43df4daa4ecae0e64f0e238da7",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_251.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_251.png"
     },
     {
-      "path": "models\\ui\\pbic_glow_308.png",
+      "path": "models/ui/pbic_glow_308.png",
       "size": 5089,
       "sha256": "f92d75f3be3ccad40d1dca0fd6eb3e68876b0e10909e6d00fba86746ea264104",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_308.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_308.png"
     },
     {
-      "path": "models\\ui\\pbic_glow_322.png",
+      "path": "models/ui/pbic_glow_322.png",
       "size": 5954,
       "sha256": "935d8680e708d0a06ff62602a2e77c45f31a7dfcdfecaa6acdbba58053552177",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_322.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_322.png"
     },
     {
-      "path": "models\\ui\\pbic_glow_335.png",
+      "path": "models/ui/pbic_glow_335.png",
       "size": 9681,
       "sha256": "6fea810e1004429386b60c48d222a7d10a2825f673986802421cae54cfda9d66",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_335.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_335.png"
     },
     {
-      "path": "models\\ui\\pbic_glow_375.png",
+      "path": "models/ui/pbic_glow_375.png",
       "size": 3490,
       "sha256": "a1f66bcf701a513ccbd99df158a295cb2211aa5a58179a31ecfd279ba2945fd0",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_375.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_375.png"
     },
     {
-      "path": "models\\ui\\pbic_glow_388.png",
+      "path": "models/ui/pbic_glow_388.png",
       "size": 270582,
       "sha256": "d3b80827e51a668e3ee2edf12691e7e9039e585f0d7f0e942566aa868f3516de",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_glow_388.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_glow_388.png"
     },
     {
-      "path": "models\\ui\\pbic_screen_163.png",
+      "path": "models/ui/pbic_screen_163.png",
       "size": 860995,
       "sha256": "de2e0e1b491f1764b6e544aac25659528d1f2f37b5f4757ffd0971c800c317d8",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_screen_163.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_screen_163.png"
     },
     {
-      "path": "models\\ui\\pbic_screen_189.png",
+      "path": "models/ui/pbic_screen_189.png",
       "size": 305234,
       "sha256": "492850d9f4cd9ff050f6ea284d6718828b7bed52042a0cd68ece6d883740ef5c",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_screen_189.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_screen_189.png"
     },
     {
-      "path": "models\\ui\\pbic_screen_199.png",
+      "path": "models/ui/pbic_screen_199.png",
       "size": 1953766,
       "sha256": "997ffa4d1246191e0bb450702854ac35bef4b1803ef1371f89f30dd113ca17cb",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_screen_199.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_screen_199.png"
     },
     {
-      "path": "models\\ui\\pbic_world_lit.png",
+      "path": "models/ui/pbic_world_lit.png",
       "size": 3824742,
       "sha256": "689585916a2dfbb8f4b54240df4412087c1c9667dcb2577b84e499b77f2b17ab",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_world_lit.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_world_lit.png"
     },
     {
-      "path": "models\\ui\\pbic_world_refl.png",
+      "path": "models/ui/pbic_world_refl.png",
       "size": 3025312,
       "sha256": "dd202b4c07df9243e141c9b50194bf095b74b6838a8f9f963137a14f0b0c8db9",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\pbic_world_refl.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/pbic_world_refl.png"
     },
     {
-      "path": "models\\ui\\showroom.mdl",
+      "path": "models/ui/showroom.mdl",
       "size": 2597244,
       "sha256": "53bd53635844d0a893f65cb6ae424386f6203fca2a253ae05b0d55c7302504bf",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models\\ui\\showroom.mdl"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/models/ui/showroom.mdl"
     },
     {
-      "path": "overviews\\pb_shootingrange.png",
+      "path": "overviews/pb_shootingrange.png",
       "size": 58903,
       "sha256": "3264fd897bf357e984ee644371a79628b40c14ac581785f9f3aa8c94821c3046",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews\\pb_shootingrange.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_shootingrange.png"
     },
     {
-      "path": "overviews\\pb_shootingrange.txt",
+      "path": "overviews/pb_shootingrange.txt",
       "size": 186,
       "sha256": "45abc7b6344cc9d2a876991292076df55cb54a312c026c7bb9583b046474e5e1",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews\\pb_shootingrange.txt"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_shootingrange.txt"
     },
     {
-      "path": "overviews\\pb_trainingcamp.png",
+      "path": "overviews/pb_trainingcamp.png",
       "size": 73426,
       "sha256": "30d8fecdcbf4185a90a7ffa733049b0dcf159fad9a2bf1e672b14d54658baa98",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews\\pb_trainingcamp.png"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_trainingcamp.png"
     },
     {
-      "path": "overviews\\pb_trainingcamp.txt",
+      "path": "overviews/pb_trainingcamp.txt",
       "size": 234,
       "sha256": "45e110354183f1975e2588480fbfec3d4febfa07946730d976fb77b8ac8009a0",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews\\pb_trainingcamp.txt"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/overviews/pb_trainingcamp.txt"
     },
     {
       "path": "practice.cfg",
@@ -491,22 +2435,78 @@
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/practice.cfg"
     },
     {
+      "path": "scripts/weapon_penguin.txt",
+      "size": 951,
+      "sha256": "0f31f95f8813d24b23638f78e2fd6801638090fb784bf520ab7aded336c5c059",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/scripts/weapon_penguin.txt"
+    },
+    {
       "path": "shop_catalog.ini",
-      "size": 113677,
-      "sha256": "2fb4522a625b22ebbba22f4fcfc745a3b5eb42ca996b03487cdacb61fc319af0",
+      "size": 138378,
+      "sha256": "bce4968ef04ab7a57ab4c06d401f39350807d5fed992d2912abdcba9ef27c934",
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/shop_catalog.ini"
     },
     {
-      "path": "sound\\effect\\MV_Ann_Bomb_Exploded.wav",
+      "path": "sound/effect/MV_Ann_Bomb_Exploded.wav",
       "size": 120010,
       "sha256": "c4faa21856227ef8e070ea6b80aa756d481c6eb0ffb9aebbdaa014eea3fb3391",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/sound\\effect\\MV_Ann_Bomb_Exploded.wav"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/sound/effect/MV_Ann_Bomb_Exploded.wav"
     },
     {
-      "path": "touch\\buymenu.cfg",
+      "path": "textures/pb_shootingrange/sr_object_lit.png",
+      "size": 4684563,
+      "sha256": "8bd4387bcaf442615de01cfc249c7e154d255ec59bf10db338cef05223f0b00b",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/textures/pb_shootingrange/sr_object_lit.png"
+    },
+    {
+      "path": "textures/pb_shootingrange/sr_wall_lit.png",
+      "size": 4434700,
+      "sha256": "be77ccc31b96ba990acb031080b48a8c053fc5c5f0b8b622142121b9c9a9d8bc",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/textures/pb_shootingrange/sr_wall_lit.png"
+    },
+    {
+      "path": "textures/pb_trainingcamp/tc_house_lit.png",
+      "size": 6735383,
+      "sha256": "204c1ec74063698b0f982ea76907341d8f6572774576844da2807f5a953a1884",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/textures/pb_trainingcamp/tc_house_lit.png"
+    },
+    {
+      "path": "textures/pb_trainingcamp/tc_object_lit.png",
+      "size": 8344844,
+      "sha256": "f1ee53bbdae585217d67acb222a121f1ec30607fc798ad33729e3f9494bd4ce5",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/textures/pb_trainingcamp/tc_object_lit.png"
+    },
+    {
+      "path": "textures/pb_trainingcamp/tc_stage_lit.png",
+      "size": 8923666,
+      "sha256": "adcb23b08fdaa04ec5810e7ee9a0a1c13a1fe98f65269d37551ebadf5dfe7a90",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/textures/pb_trainingcamp/tc_stage_lit.png"
+    },
+    {
+      "path": "touch/buymenu.cfg",
       "size": 14209,
       "sha256": "1fb2469657f69380f65d712b667f0d197e356fe21482e2402e3a1bf8a38ca18b",
-      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/touch\\buymenu.cfg"
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/touch/buymenu.cfg"
+    },
+    {
+      "path": "touch_profiles/neda",
+      "size": 4781,
+      "sha256": "cdce8f5916b08fa5d26d32b11e92e4a6f3fa7b9e1df1776ec78351cb743db918",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/touch_profiles/neda"
+    },
+    {
+      "path": "touch_profiles/neda.cfg",
+      "size": 4795,
+      "sha256": "c4268b758a0244558e0cccb3c4f046e12fcfc5ef5515b5b8ca64e63ddd5443c9",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/touch_profiles/neda.cfg"
+    },
+    {
+      "path": "touch_profiles/tr.cfg",
+      "size": 4613,
+      "sha256": "4f28f4f2147bdbcdaf1b5ee386c3f8a435869da56ffa3b5c4e54ddec914ed256",
+      "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/touch_profiles/tr.cfg"
     }
-  ]
+  ],
+  "packages": [],
+  "delete_files": []
 }
