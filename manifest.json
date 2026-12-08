@@ -1,25 +1,25 @@
 {
-  "version_name": "1.0.6",
+  "version_name": "1.0.7",
   "min_apk_version": 1,
-  "updated_at": "2026-12-07T18:02:10.487Z",
-  "changelog": "v1.0.6: Fix lobby text, showroom lighting/feet, crosshair, sight dot, FOV, swipeable radio, 3D laser, voucher/myinfo/buymenu",
+  "updated_at": "2026-12-08T23:17:20.420Z",
+  "changelog": "v1.0.7: Modular wpn_pb, 676 classic PB characters & shop_catalog, 3PV/ragdoll/HUD fixes, MainUI custom notice/event image support & launcher config bridge.",
   "files": [
     {
       "path": "dlls/libcspb_server_android_arm64.so",
-      "size": 4948680,
-      "sha256": "b36516ad09b53055c53fc99b9ff9eb27192d0b803e71cce7c2ffcd5031fd4d22",
+      "size": 5132208,
+      "sha256": "d3cb2e8aac6ad4a95ce55245e66f0286c5164e0aff4f4de5f17100873d447840",
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/dlls/libcspb_server_android_arm64.so"
     },
     {
       "path": "cl_dlls/libcspb_client_android_arm64.so",
-      "size": 3744376,
-      "sha256": "d4bdc47c55832d5b24928267b1ecc5f2a0001e6c7651233b53f3c8e85e258094",
+      "size": 3939280,
+      "sha256": "dd87f061caca022ed4835e9de0ef135163bcf44376dc8ff8abf7f034897d08af",
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libcspb_client_android_arm64.so"
     },
     {
       "path": "cl_dlls/libmenu.so",
-      "size": 24662064,
-      "sha256": "80a1fb08af57cef6ab3dfb539938e6183715e2ec88848018daddca0a60a80b05",
+      "size": 25541504,
+      "sha256": "a4dafc4bd67216abe10eaffa61be0c63357ff51ce894045450a4a87f93d00901",
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/cl_dlls/libmenu.so"
     },
     {
@@ -2442,8 +2442,8 @@
     },
     {
       "path": "shop_catalog.ini",
-      "size": 138378,
-      "sha256": "bce4968ef04ab7a57ab4c06d401f39350807d5fed992d2912abdcba9ef27c934",
+      "size": 522996,
+      "sha256": "760598dbc5655065a0a22160a2c28cb088002832ad3ddc21c7e0f20ac8f3bbae",
       "url": "https://raw.githubusercontent.com/Abduldinata/CSPB-BLANKOUT-OTA/main/files/shop_catalog.ini"
     },
     {
